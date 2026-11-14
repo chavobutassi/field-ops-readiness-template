@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field Operations Readiness Template</title>
+<meta name="description" content="An open, spreadsheet-based standard to answer one question each week: are we ready, and where should we look first?">
+<style>
+  :root { --bg:#0f1720; --card:#17212c; --line:#26343f; --text:#e7edf2; --muted:#9fb0bd; --accent:#4ade80; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); }
+  main { max-width: 880px; margin: 0 auto; padding: 48px 20px 64px; }
+  .tag { color:var(--accent); font:600 12px/1 ui-monospace, monospace; letter-spacing:.12em; text-transform:uppercase; }
+  h1 { font-size: clamp(28px, 5vw, 44px); line-height:1.1; margin:12px 0 16px; }
+  h2 { font-size: 22px; margin: 44px 0 12px; }
+  p { color: var(--muted); margin: 0 0 14px; }
+  .lead { font-size: 18px; color: var(--text); }
+  .btns { display:flex; flex-wrap:wrap; gap:10px; margin:22px 0 4px; }
+  a.btn { display:inline-block; padding:10px 16px; border-radius:8px; border:1px solid var(--line); color:var(--text); text-decoration:none; font-weight:600; background:var(--card); }
+  a.btn.primary { background:var(--accent); color:#06210f; border-color:var(--accent); }
+  a.btn:hover { filter:brightness(1.1); }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:12px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; }
+  .card b { color:var(--text); display:block; margin-bottom:4px; }
+  .card span { color:var(--muted); font-size:15px; }
+  table { width:100%; border-collapse:collapse; margin-top:8px; font-size:15px; }
+  th, td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--text); }
+  td { color:var(--muted); }
+  code, pre { font-family: ui-monospace, monospace; background:var(--card); border:1px solid var(--line); border-radius:6px; }
+  code { padding:1px 6px; }
+  pre { padding:14px; overflow:auto; color:var(--text); }
+  footer { margin-top:48px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); padding-top:18px; }
+  footer a, p a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <div class="tag">Open standard · v0.1 · MIT</div>
+  <h1>Field Operations Readiness Template</h1>
+  <p class="lead">An open, spreadsheet-based standard for organizations that run field crews and keep essential facilities working. It answers one question each week: <b>are we ready, and where should we look first?</b></p>
+  <p>Built for building cleaning and maintenance, private security, alarm monitoring, water and utility contractors, and similar services. No special software: five flat tables are enough.</p>
+
+  <div class="btns">
+    <a class="btn primary" href="templates/field_ops_blank_template.xlsx">Download blank template (.xlsx)</a>
+    <a class="btn" href="sample_data/field_ops_sample_data.xlsx">Sample data (.xlsx)</a>
+    <a class="btn" href="https://github.com/chavobutassi/field-ops-readiness-template">View on GitHub</a>
+  </div>
+
+  <h2>The five tables</h2>
+  <div class="grid">
+    <div class="card"><b>clients</b><span>The sites or customers you serve.</span></div>
+    <div class="card"><b>events</b><span>Incidents, calls and findings, with response times.</span></div>
+    <div class="card"><b>technicians</b><span>Supervisors or crew leads, their areas and shifts.</span></div>
+    <div class="card"><b>credentials</b><span>Certificates and training, with expiry dates.</span></div>
+    <div class="card"><b>work_orders</b><span>Planned and corrective work, with due dates.</span></div>
+  </div>
+
+  <h2>The weekly readiness index</h2>
+  <p>Each service area gets a score from 0 to 100:</p>
+<pre>index = 0.30 × coverage
+      + 0.20 × credentials
+      + 0.15 × response
+      + 0.20 × condition
+      + 0.15 × backlog</pre>
+  <table>
+    <tr><th>Score</th><th>Reading</th></tr>
+    <tr><td>75 or more</td><td>Ready</td></tr>
+    <tr><td>55 to 74</td><td>Watch</td></tr>
+    <tr><td>Below 55</td><td>Act this week</td></tr>
+  </table>
+  <p style="margin-top:12px">Start with the lowest area, then look at its weakest factor. The trend week to week matters more than a single number.</p>
+
+  <h2>Documentation</h2>
+  <div class="grid">
+    <a class="card" href="docs/data_dictionary.md" style="text-decoration:none"><b>Data dictionary</b><span>Every column: what to write, allowed values, examples.</span></a>
+    <a class="card" href="docs/readiness_index.md" style="text-decoration:none"><b>Readiness index</b><span>How each factor is calculated and how to adjust it.</span></a>
+    <a class="card" href="docs/weekly_routine.md" style="text-decoration:none"><b>Weekly routine</b><span>A 30-minute routine a new supervisor can follow.</span></a>
+    <a class="card" href="docs/pilot_protocol_90_days.md" style="text-decoration:none"><b>90-day pilot</b><span>Baseline, weekly measures and targets.</span></a>
+  </div>
+
+  <h2>Design principles</h2>
+  <p><b>Open formats</b> (CSV and plain Excel, no lock-in). <b>Replicable</b> in an afternoon. <b>Privacy first</b>: no personal identifiers or sensitive records in the tables. <b>Measure, then decide</b>: every number can be checked against your own records. All sample data is simulated.</p>
+
+  <footer>
+    By Claudio Julián Butassi, Data Analytics ·
+    <a href="https://cjbutassi-datar.vercel.app">Portfolio</a> ·
+    <a href="https://github.com/chavobutassi">GitHub</a> · MIT License
+  </footer>
+</main>
+</body>
+</html>
