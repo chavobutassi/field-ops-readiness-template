@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field Ops Readiness · Command view</title>
+<meta name="description" content="Daily command view: readiness index, alerts, task distribution, posts and rotations, credential compliance.">
+<style>
+  :root { --bg:#0f1720; --card:#17212c; --card2:#1d2a37; --line:#26343f; --text:#e7edf2; --muted:#9fb0bd;
+          --ok:#4ade80; --warn:#fbbf24; --crit:#f87171; --info:#60a5fa; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--text); }
+  a { color:var(--ok); }
+  header { padding:18px 16px 0; max-width:1100px; margin:0 auto; }
+  .top { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:baseline; justify-content:space-between; }
+  h1 { font-size:20px; margin:0; }
+  .meta { color:var(--muted); font-size:13px; }
+  .badge { display:inline-block; padding:1px 8px; border-radius:99px; font:600 11px/18px ui-monospace,monospace; letter-spacing:.06em; text-transform:uppercase; border:1px solid var(--line); }
+  .badge.demo { color:var(--warn); border-color:var(--warn); }
+  nav { display:flex; gap:4px; overflow-x:auto; margin-top:14px; border-bottom:1px solid var(--line); position:sticky; top:0; background:var(--bg); z-index:5; }
+  nav button { background:none; border:0; color:var(--muted); font:600 14px system-ui; padding:11px 12px; cursor:pointer; border-bottom:2px solid transparent; white-space:nowrap; }
+  nav button.on { color:var(--text); border-color:var(--ok); }
+  nav .n { margin-left:5px; font-size:11px; padding:0 6px; border-radius:99px; background:var(--crit); color:#2a0a0a; }
+  main { max-width:1100px; margin:0 auto; padding:16px 16px 60px; }
+  section { display:none; } section.on { display:block; }
+  h2 { font-size:15px; margin:26px 0 10px; color:var(--muted); font-weight:600; letter-spacing:.04em; text-transform:uppercase; }
+  .grid { display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; }
+  .hero { display:flex; flex-wrap:wrap; gap:18px; align-items:center; }
+  .big { font:700 64px/1 system-ui; }
+  .ok { color:var(--ok); } .warn { color:var(--warn); } .crit { color:var(--crit); } .info { color:var(--info); }
+  .bg-ok { background:var(--ok); } .bg-warn { background:var(--warn); } .bg-crit { background:var(--crit); } .bg-info { background:var(--info); }
+  .kpis { display:flex; gap:10px; flex-wrap:wrap; }
+  .kpi { background:var(--card2); border-radius:8px; padding:8px 12px; min-width:92px; }
+  .kpi b { display:block; font-size:22px; } .kpi span { color:var(--muted); font-size:12px; }
+  .row { display:flex; gap:10px; align-items:center; justify-content:space-between; flex-wrap:wrap; }
+  .zone { padding:12px 14px; }
+  .zone .name { font-weight:600; } .zone .sc { font:700 22px system-ui; }
+  .bars { display:grid; grid-template-columns:repeat(5,1fr); gap:6px; margin-top:8px; }
+  .bar { font-size:11px; color:var(--muted); } .bar i { display:block; height:5px; border-radius:3px; background:var(--line); margin-top:3px; overflow:hidden; } .bar i u { display:block; height:100%; }
+  .tiny { font-size:12px; color:var(--muted); }
+  .chips { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px; }
+  .chip { border:1px solid var(--line); background:var(--card); color:var(--muted); border-radius:99px; padding:4px 12px; font:600 13px system-ui; cursor:pointer; }
+  .chip.on { color:var(--text); border-color:var(--ok); }
+  select { background:var(--card); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:6px 8px; font:14px system-ui; }
+  .alert { border-left:4px solid var(--line); padding:10px 12px; margin-bottom:8px; background:var(--card); border-radius:0 8px 8px 0; }
+  .alert.critical { border-color:var(--crit); } .alert.warning { border-color:var(--warn); } .alert.info { border-color:var(--info); }
+  .alert .t { font-weight:600; } .alert .d { color:var(--muted); font-size:14px; } .alert .a { font-size:13px; margin-top:3px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th,td { text-align:left; padding:8px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); font-weight:600; font-size:12px; text-transform:uppercase; letter-spacing:.04em; }
+  .scroll { overflow-x:auto; }
+  .cell { border-radius:6px; padding:5px 8px; font-size:13px; min-width:110px; background:var(--card2); }
+  .cell.ok { border:1px solid #1f5a37; color:var(--text); } .cell.warn { border:1px solid #6b5412; } .cell.gap { border:1px solid #7a2a2a; background:#2a1517; color:var(--crit); font-weight:600; }
+  .cell small { display:block; color:var(--muted); font-weight:400; font-size:11px; }
+  .pill { display:inline-block; padding:2px 8px; border-radius:99px; font-size:12px; margin:2px 4px 2px 0; background:var(--card2); border:1px solid var(--line); }
+  .pill.expired { border-color:var(--crit); color:var(--crit); } .pill.critical { border-color:var(--crit); color:var(--crit); } .pill.expiring { border-color:var(--warn); color:var(--warn); } .pill.valid { color:var(--muted); }
+  .meter { height:8px; background:var(--line); border-radius:4px; overflow:hidden; } .meter u { display:block; height:100%; background:var(--ok); }
+  button.act { background:var(--ok); color:#06210f; border:0; border-radius:8px; padding:9px 14px; font:700 14px system-ui; cursor:pointer; }
+  button.act[disabled] { opacity:.4; cursor:default; }
+  .empty { color:var(--muted); padding:20px; text-align:center; }
+  footer { margin-top:40px; color:var(--muted); font-size:13px; }
+  @media (max-width:560px){ .big{font-size:52px} .bars{grid-template-columns:repeat(5,1fr)} }
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>Field Ops Readiness <span class="meta">· command view</span></h1>
+    <div class="meta"><span id="modeBadge"></span> <span id="stamp">loading…</span> · <a href="../">about the standard</a></div>
+  </div>
+  <nav id="nav"></nav>
+</header>
+<main>
+  <section id="s-overview"></section>
+  <section id="s-alerts"></section>
+  <section id="s-tasks"></section>
+  <section id="s-posts"></section>
+  <section id="s-compliance"></section>
+  <section id="s-sites"></section>
+  <footer>Generated daily by <code>engine/run.py</code> from the CSV tables in <code>data/</code>. Edit the tables, commit, and the next run updates this page.</footer>
+</main>
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const LABEL_CLASS = { "Ready": "ok", "Watch": "warn", "Act this week": "crit" };
+const SEV_CLASS = { critical: "crit", warning: "warn", info: "info" };
+const FACTOR_NAME = { coverage: "Coverage", credentials: "Credentials", response: "Response", condition: "Condition", backlog: "Backlog" };
+const scoreClass = (n) => (n >= 75 ? "ok" : n >= 55 ? "warn" : "crit");
+const TABS = [["overview", "Overview"], ["alerts", "Alerts"], ["tasks", "Tasks"], ["posts", "Posts & rotation"], ["compliance", "Compliance"], ["sites", "Sites"]];
+let S = null, view = "overview";
+const filters = { sev: "all", zone: "all", approved: new Set() };
+
+fetch("data/state.json", { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then((s) => { S = s; init(); })
+  .catch((e) => { document.querySelector("main").innerHTML = `<div class="empty">Could not load <code>data/state.json</code> (${esc(e.message)}). Run <code>python engine/run.py</code> or wait for the daily workflow.</div>`; });
+
+function init() {
+  $("stamp").textContent = `data as of ${S.reference_date}`;
+  if (S.mode === "demo") $("modeBadge").innerHTML = '<span class="badge demo" title="Simulated data, dates rebased to today">demo data</span>';
+  renderNav(); renderAll(); show(location.hash.slice(1) || "overview");
+}
+window.addEventListener("hashchange", () => { if (S) show(location.hash.slice(1)); });
+function renderNav() {
+  $("nav").innerHTML = TABS.map(([id, name]) => {
+    const n = id === "alerts" ? S.overall.critical : 0;
+    return `<button data-v="${id}">${name}${n ? `<span class="n">${n}</span>` : ""}</button>`;
+  }).join("");
+  $("nav").onclick = (e) => { const b = e.target.closest("button"); if (b) show(b.dataset.v); };
+}
+function show(v) {
+  if (!TABS.some(([id]) => id === v)) v = "overview";
+  view = v; history.replaceState(null, "", "#" + v);
+  document.querySelectorAll("section").forEach((s) => s.classList.toggle("on", s.id === "s-" + v));
+  document.querySelectorAll("nav button").forEach((b) => b.classList.toggle("on", b.dataset.v === v));
+}
+function renderAll() { overview(); alerts(); tasks(); posts(); compliance(); sites(); }
+const techName = (id) => (S.tasks.workload.find((t) => t.id === id) || {}).name || id || "—";
+const fmtDelta = (d) => (d == null ? "" : `<span class="${d > 0 ? "ok" : d < 0 ? "crit" : ""}">${d > 0 ? "▲" : d < 0 ? "▼" : "■"} ${Math.abs(d).toFixed(1)}</span>`);
+
+/* ---------------------------------------------------------------- overview */
+function spark(h, key) {
+  if (h.length < 2) return '<div class="tiny">The trend line appears after two daily runs.</div>';
+  const vals = h.map((x) => key(x)), W = 300, H = 56, lo = Math.min(...vals, 40), hi = Math.max(...vals, 100);
+  const pts = vals.map((v, i) => `${(i / (vals.length - 1)) * W},${H - ((v - lo) / (hi - lo || 1)) * (H - 6) - 3}`).join(" ");
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" role="img" aria-label="readiness trend"><polyline fill="none" stroke="var(--ok)" stroke-width="2" points="${pts}"/></svg>`;
+}
+function overview() {
+  const o = S.overall, c = S.changes, cls = LABEL_CLASS[o.label];
+  const changes = c.first_run ? '<div class="tiny">First run: baseline recorded. Changes will be listed from the next run.</div>'
+    : (!c.new.length && !c.resolved.length) ? '<div class="tiny">Quiet since the last run: nothing new, nothing resolved.</div>'
+    : `${c.new_detail.map((a) => `<div>🔺 <span class="${SEV_CLASS[a.severity]}">${esc(a.title)}</span></div>`).join("")}
+       ${c.resolved.length ? `<div class="ok">✔ ${c.resolved.length} alert(s) resolved</div>` : ""}`;
+  $("s-overview").innerHTML = `
+    <div class="card hero">
+      <div><div class="tiny">Company-wide readiness</div><div class="big ${cls}">${o.index.toFixed(1)}</div></div>
+      <div>
+        <div class="${cls}" style="font-weight:700;font-size:18px">${esc(o.label)}</div>
+        <div class="tiny">vs. last run ${fmtDelta(o.delta_day) || "—"} · vs. 7 days ago ${fmtDelta(o.delta_week) || "—"}</div>
+        <div class="kpis" style="margin-top:10px">
+          <div class="kpi"><b class="crit">${o.critical}</b><span>critical</span></div>
+          <div class="kpi"><b class="warn">${o.warning}</b><span>warning</span></div>
+          <div class="kpi"><b>${S.compliance.valid_pct}%</b><span>credentials valid</span></div>
+          <div class="kpi"><b>${S.tasks.suggestions.length}</b><span>orders to reassign</span></div>
+        </div>
+      </div>
+      <div style="flex:1;min-width:220px">${spark(S.history, (x) => x.overall)}</div>
+    </div>
+    <h2>What changed</h2><div class="card">${changes}</div>
+    <h2>Where to look first</h2>
+    <div class="grid">${S.zones.map((z) => {
+      const zc = LABEL_CLASS[z.label];
+      return `<div class="card zone">
+        <div class="row"><span class="name">${esc(z.zone)}</span><span class="sc ${zc}">${z.index.toFixed(1)}</span></div>
+        <div class="tiny">${z.sites} site(s) · ${z.supervisors.length} supervisor(s) · ${z.alerts_open} alert(s)${z.weakest ? ` · weakest: <b>${FACTOR_NAME[z.weakest]}</b>` : ""}</div>
+        <div class="bars">${Object.entries(z.factors).map(([k, f]) => `<div class="bar">${FACTOR_NAME[k].slice(0, 5)}<i><u class="bg-${scoreClass(f.score)}" style="width:${f.score}%"></u></i></div>`).join("")}</div>
+      </div>`;
+    }).join("")}</div>
+    <h2>Today's top actions</h2>${S.alerts.filter((a) => a.severity === "critical").slice(0, 5).map(alertHtml).join("") || '<div class="empty">No critical alerts. ✔</div>'}`;
+}
+
+/* ------------------------------------------------------------------ alerts */
+function alertHtml(a) {
+  return `<div class="alert ${a.severity}"><div class="row"><span class="t">${esc(a.title)}</span><span class="tiny">${esc(a.zone)} · open ${a.days_open}d</span></div>
+    <div class="d">${esc(a.detail)}</div><div class="a ${SEV_CLASS[a.severity]}">→ ${esc(a.action)}</div></div>`;
+}
+function alerts() {
+  const zones = [...new Set(S.alerts.map((a) => a.zone).filter(Boolean))].sort();
+  const sevs = ["all", "critical", "warning", "info"];
+  const list = S.alerts.filter((a) => (filters.sev === "all" || a.severity === filters.sev) && (filters.zone === "all" || a.zone === filters.zone));
+  $("s-alerts").innerHTML = `<div class="chips">${sevs.map((s) => `<button class="chip ${filters.sev === s ? "on" : ""}" data-sev="${s}">${s === "all" ? "All" : s[0].toUpperCase() + s.slice(1)} (${s === "all" ? S.alerts.length : S.alerts.filter((a) => a.severity === s).length})</button>`).join("")}
+    <select id="zoneSel"><option value="all">All zones</option>${zones.map((z) => `<option ${filters.zone === z ? "selected" : ""}>${esc(z)}</option>`).join("")}</select></div>
+    ${list.map(alertHtml).join("") || '<div class="empty">Nothing here.</div>'}`;
+  $("s-alerts").querySelectorAll("[data-sev]").forEach((b) => (b.onclick = () => { filters.sev = b.dataset.sev; alerts(); }));
+  $("zoneSel").onchange = (e) => { filters.zone = e.target.value; alerts(); };
+}
+
+/* ------------------------------------------------------------------- tasks */
+function tasks() {
+  const T = S.tasks, maxLoad = Math.max(1, ...T.workload.map((w) => w.load));
+  const sug = T.suggestions;
+  $("s-tasks").innerHTML = `
+    <h2>Workload by supervisor</h2>
+    <div class="card scroll"><table><tr><th>Supervisor</th><th>Zones</th><th>Status</th><th>Open</th><th>Overdue</th><th style="width:30%">Load</th></tr>
+      ${T.workload.map((w) => `<tr><td><b>${esc(w.name)}</b><div class="tiny">${esc(w.role)}</div></td><td>${esc(w.zones.join(", "))}</td><td>${esc(w.status)} · ${esc(w.shift)}</td><td>${w.open}</td><td class="${w.overdue ? "crit" : ""}">${w.overdue}</td>
+      <td><div class="meter"><u style="width:${(w.load / maxLoad) * 100}%;background:var(--${w.open > S.config.max_open_orders_per_tech ? "warn" : "ok"})"></u></div></td></tr>`).join("")}</table></div>
+    <h2>Suggested assignments</h2>
+    ${sug.length ? `<div class="card scroll"><table><tr><th></th><th>Order</th><th>Why</th><th>Zone</th><th>Due</th><th>Now</th><th>Suggest</th></tr>
+      ${sug.map((s) => `<tr><td><input type="checkbox" data-o="${esc(s.order_id)}" ${filters.approved.has(s.order_id) ? "checked" : ""} ${s.suggested ? "" : "disabled"}></td>
+      <td><b>${esc(s.order_id)}</b> <span class="${s.priority === "Urgent" ? "crit" : s.priority === "High" ? "warn" : ""}">${esc(s.priority)}</span><div class="tiny">${esc(s.type)} · ${esc(s.client)}</div></td>
+      <td class="tiny">${esc(s.reason)}</td><td>${esc(s.zone)}</td><td>${esc(s.due_date)}</td><td>${esc(techName(s.current))}</td>
+      <td><b class="ok">${esc(s.suggested_name || "—")}</b>${s.outside_zone ? '<div class="tiny warn">outside zone</div>' : ""}</td></tr>`).join("")}</table></div>
+      <p><button class="act" id="dl" disabled>Download approved (CSV)</button> <span class="tiny" id="dlnote">Tick the orders you approve. Paste the technician ids into <code>data/work_orders.csv</code> and commit; the next run recalculates.</span></p>`
+      : '<div class="empty">Every order has a valid owner. ✔</div>'}
+    <h2>All open orders</h2>
+    <div class="card scroll"><table><tr><th>Order</th><th>Zone</th><th>Priority</th><th>Due</th><th>Owner</th><th>Status</th></tr>
+      ${T.orders.map((o) => `<tr><td><b>${esc(o.id)}</b><div class="tiny">${esc(o.type)} · ${esc(o.client)}</div></td><td>${esc(o.zone)}</td>
+      <td class="${o.priority === "Urgent" ? "crit" : o.priority === "High" ? "warn" : ""}">${esc(o.priority)}</td>
+      <td class="${o.days_to_due < 0 ? "crit" : ""}">${esc(o.due_date)}${o.days_to_due < 0 ? `<div class="tiny">${-o.days_to_due}d late</div>` : ""}</td>
+      <td>${esc(o.technician || "—")}</td><td>${esc(o.status)}</td></tr>`).join("")}</table></div>`;
+  const dl = $("dl");
+  if (dl) {
+    const sync = () => { dl.disabled = !filters.approved.size; };
+    $("s-tasks").querySelectorAll("[data-o]").forEach((c) => (c.onchange = () => { c.checked ? filters.approved.add(c.dataset.o) : filters.approved.delete(c.dataset.o); sync(); }));
+    sync();
+    dl.onclick = () => {
+      const rows = sug.filter((s) => filters.approved.has(s.order_id) && s.suggested).map((s) => `${s.order_id},${s.suggested}`);
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob(["order_id,technician_id\n" + rows.join("\n") + "\n"], { type: "text/csv" }));
+      a.download = `approved_assignments_${S.reference_date}.csv`; a.click();
+    };
+  }
+}
+
+/* ------------------------------------------------------------------- posts */
+function posts() {
+  const R = S.rotation;
+  const wk = (d) => new Date(d + "T00:00").toLocaleDateString("en", { month: "short", day: "numeric" });
+  $("s-posts").innerHTML = `
+    <p class="tiny">Each post needs a supervisor who covers the zone and holds the required credential for the whole week. Night and on-call posts rotate; day posts stay stable. Red cells are gaps; amber cells need attention (double-booked or off the usual shift).</p>
+    <div class="card scroll"><table><tr><th>Post</th>${R.weeks.map((w) => `<th>Week of ${wk(w)}</th>`).join("")}</tr>
+      ${R.rows.map((r) => `<tr><td><b>${esc(r.name)}</b><div class="tiny">${esc(r.zone)} · ${esc(r.shift)}${r.required_credential ? " · needs " + esc(r.required_credential) : ""}</div></td>
+      ${r.cells.map((c) => `<td><div class="cell ${c.status}">${c.technician_id ? esc(techName(c.technician_id)) : "UNFILLED"}${c.note ? `<small>${esc(c.note)}</small>` : ""}</div></td>`).join("")}</tr>`).join("")}</table></div>
+    <h2>Fairness (posts held over the period)</h2>
+    <div class="card">${Object.entries(R.fairness).sort((a, b) => b[1] - a[1]).map(([id, n]) => `<div class="row"><span>${esc(techName(id))}</span><span class="tiny">${n}</span></div>`).join("") || '<div class="empty">No posts filled.</div>'}</div>`;
+}
+
+/* -------------------------------------------------------------- compliance */
+function compliance() {
+  const C = S.compliance, t = C.totals;
+  $("s-compliance").innerHTML = `
+    <div class="kpis"><div class="kpi"><b>${C.valid_pct}%</b><span>not expired</span></div><div class="kpi"><b class="crit">${t.expired + t.critical}</b><span>expired or ≤${S.config.credential_warn_days > 30 ? 14 : 7}d</span></div>
+      <div class="kpi"><b class="warn">${t.expiring}</b><span>expiring ≤${S.config.credential_warn_days}d</span></div><div class="kpi"><b class="ok">${t.valid}</b><span>valid</span></div></div>
+    <h2>By supervisor</h2>
+    <div class="grid">${C.techs.map((p) => `<div class="card"><div class="row"><b>${esc(p.name)}</b><span class="tiny">${esc(p.zones.join(", "))}</span></div>
+      ${p.credentials.map((c) => `<span class="pill ${c.status}" title="${esc(c.expires_on)}">${esc(c.name)} · ${c.days_left < 0 ? `expired ${-c.days_left}d ago` : `${c.days_left}d`}</span>`).join("") || '<div class="tiny">No credentials recorded.</div>'}</div>`).join("")}</div>`;
+}
+
+/* ------------------------------------------------------------------- sites */
+function sites() {
+  const I = S.info, ev = Object.entries(I.events_30d);
+  $("s-sites").innerHTML = `
+    <h2>Last 30 days</h2>
+    <div class="card">${ev.length ? ev.map(([k, v]) => `<div class="row"><span>${esc(k)}</span><span class="tiny">${v.events} events · ${v.resolved} resolved</span></div>`).join("") : '<div class="empty">No events in the last 30 days.</div>'}</div>
+    <h2>Sites</h2>
+    <div class="card scroll"><table><tr><th>Site</th><th>Zone</th><th>Plan</th><th>Status</th><th>Last service</th></tr>
+      ${I.clients.map((c) => `<tr><td><b>${esc(c.name)}</b><div class="tiny">${esc(c.type)}</div></td><td>${esc(c.zone)}</td><td>${esc(c.plan)}</td>
+      <td class="${c.status === "OK" ? "ok" : c.status === "Open violation" ? "crit" : "warn"}">${esc(c.status)}</td><td>${esc(c.last_service_date)}${c.days_since_service != null ? `<div class="tiny">${c.days_since_service}d ago</div>` : ""}</td></tr>`).join("")}</table></div>`;
+}
+</script>
+</body>
+</html>

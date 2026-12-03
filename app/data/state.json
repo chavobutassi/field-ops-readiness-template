@@ -1,0 +1,2309 @@
+{
+ "generated_at": "2026-12-02T22:25:56+00:00",
+ "reference_date": "2026-12-02",
+ "mode": "demo",
+ "demo_shift_days": 57,
+ "config": {
+  "weights": {
+   "coverage": 0.3,
+   "credentials": 0.2,
+   "response": 0.15,
+   "condition": 0.2,
+   "backlog": 0.15
+  },
+  "thresholds": {
+   "ready": 75,
+   "watch": 55
+  },
+  "response": {
+   "target_min": 30,
+   "penalty_per_min": 1.2,
+   "window_days": 60
+  },
+  "credential_warn_days": 60,
+  "max_open_orders_per_tech": 4
+ },
+ "overall": {
+  "index": 79.4,
+  "label": "Ready",
+  "sites": 32,
+  "delta_day": null,
+  "delta_week": null,
+  "critical": 7,
+  "warning": 28,
+  "info": 12
+ },
+ "zones": [
+  {
+   "zone": "New Jersey",
+   "sites": 4,
+   "supervisors": [],
+   "index": 47.0,
+   "label": "Act this week",
+   "factors": {
+    "coverage": {
+     "score": 0.0,
+     "weight": 0.3,
+     "points_lost": 30.0
+    },
+    "credentials": {
+     "score": 0.0,
+     "weight": 0.2,
+     "points_lost": 20.0
+    },
+    "response": {
+     "score": 100.0,
+     "weight": 0.15,
+     "points_lost": 0.0
+    },
+    "condition": {
+     "score": 100.0,
+     "weight": 0.2,
+     "points_lost": 0.0
+    },
+    "backlog": {
+     "score": 80,
+     "weight": 0.15,
+     "points_lost": 3.0
+    }
+   },
+   "weakest": "coverage",
+   "median_response_min": 25.0,
+   "overdue_orders": 1,
+   "alerts_open": 6
+  },
+  {
+   "zone": "Long Island",
+   "sites": 2,
+   "supervisors": [
+    "T-02"
+   ],
+   "index": 66.6,
+   "label": "Watch",
+   "factors": {
+    "coverage": {
+     "score": 60.0,
+     "weight": 0.3,
+     "points_lost": 12.0
+    },
+    "credentials": {
+     "score": 100.0,
+     "weight": 0.2,
+     "points_lost": 0.0
+    },
+    "response": {
+     "score": 90.4,
+     "weight": 0.15,
+     "points_lost": 1.4
+    },
+    "condition": {
+     "score": 0.0,
+     "weight": 0.2,
+     "points_lost": 20.0
+    },
+    "backlog": {
+     "score": 100.0,
+     "weight": 0.15,
+     "points_lost": 0.0
+    }
+   },
+   "weakest": "condition",
+   "median_response_min": 38.0,
+   "overdue_orders": 0,
+   "alerts_open": 6
+  },
+  {
+   "zone": "Bronx",
+   "sites": 6,
+   "supervisors": [
+    "T-03"
+   ],
+   "index": 80.9,
+   "label": "Ready",
+   "factors": {
+    "coverage": {
+     "score": 60.0,
+     "weight": 0.3,
+     "points_lost": 12.0
+    },
+    "credentials": {
+     "score": 100.0,
+     "weight": 0.2,
+     "points_lost": 0.0
+    },
+    "response": {
+     "score": 94.6,
+     "weight": 0.15,
+     "points_lost": 0.8
+    },
+    "condition": {
+     "score": 83.3,
+     "weight": 0.2,
+     "points_lost": 3.3
+    },
+    "backlog": {
+     "score": 80,
+     "weight": 0.15,
+     "points_lost": 3.0
+    }
+   },
+   "weakest": "coverage",
+   "median_response_min": 34.5,
+   "overdue_orders": 1,
+   "alerts_open": 7
+  },
+  {
+   "zone": "Manhattan",
+   "sites": 6,
+   "supervisors": [
+    "T-01",
+    "T-04"
+   ],
+   "index": 84.8,
+   "label": "Ready",
+   "factors": {
+    "coverage": {
+     "score": 85.0,
+     "weight": 0.3,
+     "points_lost": 4.5
+    },
+    "credentials": {
+     "score": 100.0,
+     "weight": 0.2,
+     "points_lost": 0.0
+    },
+    "response": {
+     "score": 93.4,
+     "weight": 0.15,
+     "points_lost": 1.0
+    },
+    "condition": {
+     "score": 66.7,
+     "weight": 0.2,
+     "points_lost": 6.7
+    },
+    "backlog": {
+     "score": 80,
+     "weight": 0.15,
+     "points_lost": 3.0
+    }
+   },
+   "weakest": "condition",
+   "median_response_min": 35.5,
+   "overdue_orders": 1,
+   "alerts_open": 12
+  },
+  {
+   "zone": "Brooklyn",
+   "sites": 6,
+   "supervisors": [
+    "T-01",
+    "T-05"
+   ],
+   "index": 85.5,
+   "label": "Ready",
+   "factors": {
+    "coverage": {
+     "score": 85.0,
+     "weight": 0.3,
+     "points_lost": 4.5
+    },
+    "credentials": {
+     "score": 100.0,
+     "weight": 0.2,
+     "points_lost": 0.0
+    },
+    "response": {
+     "score": 100.0,
+     "weight": 0.15,
+     "points_lost": 0.0
+    },
+    "condition": {
+     "score": 50.0,
+     "weight": 0.2,
+     "points_lost": 10.0
+    },
+    "backlog": {
+     "score": 100.0,
+     "weight": 0.15,
+     "points_lost": 0.0
+    }
+   },
+   "weakest": "condition",
+   "median_response_min": 22.0,
+   "overdue_orders": 0,
+   "alerts_open": 7
+  },
+  {
+   "zone": "Staten Island",
+   "sites": 4,
+   "supervisors": [
+    "T-05"
+   ],
+   "index": 88.0,
+   "label": "Ready",
+   "factors": {
+    "coverage": {
+     "score": 60.0,
+     "weight": 0.3,
+     "points_lost": 12.0
+    },
+    "credentials": {
+     "score": 100.0,
+     "weight": 0.2,
+     "points_lost": 0.0
+    },
+    "response": {
+     "score": 100.0,
+     "weight": 0.15,
+     "points_lost": 0.0
+    },
+    "condition": {
+     "score": 100.0,
+     "weight": 0.2,
+     "points_lost": 0.0
+    },
+    "backlog": {
+     "score": 100.0,
+     "weight": 0.15,
+     "points_lost": 0.0
+    }
+   },
+   "weakest": "coverage",
+   "median_response_min": 22.0,
+   "overdue_orders": 0,
+   "alerts_open": 3
+  },
+  {
+   "zone": "Westchester",
+   "sites": 3,
+   "supervisors": [
+    "T-03"
+   ],
+   "index": 88.0,
+   "label": "Ready",
+   "factors": {
+    "coverage": {
+     "score": 60.0,
+     "weight": 0.3,
+     "points_lost": 12.0
+    },
+    "credentials": {
+     "score": 100.0,
+     "weight": 0.2,
+     "points_lost": 0.0
+    },
+    "response": {
+     "score": 100.0,
+     "weight": 0.15,
+     "points_lost": 0.0
+    },
+    "condition": {
+     "score": 100.0,
+     "weight": 0.2,
+     "points_lost": 0.0
+    },
+    "backlog": {
+     "score": 100.0,
+     "weight": 0.15,
+     "points_lost": 0.0
+    }
+   },
+   "weakest": "coverage",
+   "median_response_min": 23.5,
+   "overdue_orders": 0,
+   "alerts_open": 3
+  },
+  {
+   "zone": "Queens",
+   "sites": 1,
+   "supervisors": [
+    "T-02",
+    "T-04"
+   ],
+   "index": 95.5,
+   "label": "Ready",
+   "factors": {
+    "coverage": {
+     "score": 85.0,
+     "weight": 0.3,
+     "points_lost": 4.5
+    },
+    "credentials": {
+     "score": 100.0,
+     "weight": 0.2,
+     "points_lost": 0.0
+    },
+    "response": {
+     "score": 100.0,
+     "weight": 0.15,
+     "points_lost": 0.0
+    },
+    "condition": {
+     "score": 100.0,
+     "weight": 0.2,
+     "points_lost": 0.0
+    },
+    "backlog": {
+     "score": 100.0,
+     "weight": 0.15,
+     "points_lost": 0.0
+    }
+   },
+   "weakest": "coverage",
+   "median_response_min": 14.5,
+   "overdue_orders": 0,
+   "alerts_open": 3
+  }
+ ],
+ "alerts": [
+  {
+   "key": "COV-New Jersey",
+   "severity": "critical",
+   "type": "coverage",
+   "zone": "New Jersey",
+   "title": "No supervisor based in New Jersey",
+   "detail": "4 site(s) have nobody assigned to the area.",
+   "action": "Assign or hire a supervisor, or formally extend a neighbouring zone.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "IDX-New Jersey",
+   "severity": "critical",
+   "type": "index",
+   "zone": "New Jersey",
+   "title": "New Jersey is at 47.0 (Act this week)",
+   "detail": "Weakest factor: coverage.",
+   "action": "Start with coverage.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "POST-P-04",
+   "severity": "critical",
+   "type": "post",
+   "zone": "Bronx",
+   "title": "Post unfilled: Bronx day supervisor",
+   "detail": "No eligible supervisor now; first gap week of 2026-11-30 (4 of 4 weeks). Requires: School site clearance.",
+   "action": "Renew the required credential, widen a supervisor's zones, or add a person.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "POST-P-08",
+   "severity": "critical",
+   "type": "post",
+   "zone": "New Jersey",
+   "title": "Post unfilled: New Jersey day supervisor",
+   "detail": "No eligible supervisor now; first gap week of 2026-11-30 (4 of 4 weeks).",
+   "action": "Renew the required credential, widen a supervisor's zones, or add a person.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "SITE-S-0023",
+   "severity": "critical",
+   "type": "site",
+   "zone": "Manhattan",
+   "title": "Open violation: Ellery High School",
+   "detail": "A violation is open at this site.",
+   "action": "Resolve and document it.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "WO-LATE-WO-1002",
+   "severity": "critical",
+   "type": "order",
+   "zone": "Bronx",
+   "title": "Overdue: WO-1002 · Deep sanitation · Alder Senior Residence",
+   "detail": "Urgent priority, 5 day(s) late. Assigned to Elena Marquez.",
+   "action": "Close it, reschedule it or reassign it today.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "WO-UNASSIGNED-WO-1013",
+   "severity": "critical",
+   "type": "order",
+   "zone": "Bronx",
+   "title": "Unassigned: WO-1013 · Roof drain and gutter · Fenwick Market",
+   "detail": "Urgent priority, due 2026-12-11.",
+   "action": "Assign it (see suggested assignments).",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "CRED-T-01-School site clearance",
+   "severity": "warning",
+   "type": "credential",
+   "zone": "Manhattan",
+   "title": "Elena Marquez: School site clearance expiring",
+   "detail": "Expires in 50 day(s) (2027-01-21).",
+   "action": "Book the renewal.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "CRED-T-02-Chemical safety (HazCom)",
+   "severity": "warning",
+   "type": "credential",
+   "zone": "Queens",
+   "title": "Jorge Palacios: Chemical safety (HazCom) expiring",
+   "detail": "Expires in 27 day(s) (2026-12-29). Needed for: Long Island night duty.",
+   "action": "Book the renewal.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "CRED-T-02-Infection control (senior care)",
+   "severity": "warning",
+   "type": "credential",
+   "zone": "Queens",
+   "title": "Jorge Palacios: Infection control (senior care) expiring",
+   "detail": "Expires in 50 day(s) (2027-01-21).",
+   "action": "Book the renewal.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "CRED-T-04-Chemical safety (HazCom)",
+   "severity": "warning",
+   "type": "credential",
+   "zone": "Manhattan",
+   "title": "Victor Salinas: Chemical safety (HazCom) expiring",
+   "detail": "Expires in 27 day(s) (2026-12-29). Needed for: Manhattan day supervisor.",
+   "action": "Book the renewal.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "CRED-T-04-School site clearance",
+   "severity": "warning",
+   "type": "credential",
+   "zone": "Manhattan",
+   "title": "Victor Salinas: School site clearance expiring",
+   "detail": "Expires in 27 day(s) (2026-12-29).",
+   "action": "Book the renewal.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "CRED-T-05-Chemical safety (HazCom)",
+   "severity": "warning",
+   "type": "credential",
+   "zone": "Brooklyn",
+   "title": "Amira Haddad: Chemical safety (HazCom) expiring",
+   "detail": "Expires in 27 day(s) (2026-12-29). Needed for: Brooklyn day supervisor.",
+   "action": "Book the renewal.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "CRED-T-05-Infection control (senior care)",
+   "severity": "warning",
+   "type": "credential",
+   "zone": "Brooklyn",
+   "title": "Amira Haddad: Infection control (senior care) expiring",
+   "detail": "Expires in 27 day(s) (2026-12-29). Needed for: Staten Island on-call.",
+   "action": "Book the renewal.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "EVT-Bronx",
+   "severity": "warning",
+   "type": "event",
+   "zone": "Bronx",
+   "title": "4 unresolved event(s) in Bronx",
+   "detail": "Calls or findings still open.",
+   "action": "Close or escalate them.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "EVT-Brooklyn",
+   "severity": "warning",
+   "type": "event",
+   "zone": "Brooklyn",
+   "title": "5 unresolved event(s) in Brooklyn",
+   "detail": "Calls or findings still open.",
+   "action": "Close or escalate them.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "EVT-Long Island",
+   "severity": "warning",
+   "type": "event",
+   "zone": "Long Island",
+   "title": "1 unresolved event(s) in Long Island",
+   "detail": "Calls or findings still open.",
+   "action": "Close or escalate them.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "EVT-Manhattan",
+   "severity": "warning",
+   "type": "event",
+   "zone": "Manhattan",
+   "title": "2 unresolved event(s) in Manhattan",
+   "detail": "Calls or findings still open.",
+   "action": "Close or escalate them.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "EVT-New Jersey",
+   "severity": "warning",
+   "type": "event",
+   "zone": "New Jersey",
+   "title": "3 unresolved event(s) in New Jersey",
+   "detail": "Calls or findings still open.",
+   "action": "Close or escalate them.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "EVT-Staten Island",
+   "severity": "warning",
+   "type": "event",
+   "zone": "Staten Island",
+   "title": "3 unresolved event(s) in Staten Island",
+   "detail": "Calls or findings still open.",
+   "action": "Close or escalate them.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "EVT-Westchester",
+   "severity": "warning",
+   "type": "event",
+   "zone": "Westchester",
+   "title": "1 unresolved event(s) in Westchester",
+   "detail": "Calls or findings still open.",
+   "action": "Close or escalate them.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "IDX-Long Island",
+   "severity": "warning",
+   "type": "index",
+   "zone": "Long Island",
+   "title": "Long Island is at 66.6 (Watch)",
+   "detail": "Weakest factor: condition.",
+   "action": "Start with condition.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "LOAD-T-01",
+   "severity": "warning",
+   "type": "workload",
+   "zone": "Manhattan",
+   "title": "Elena Marquez has 5 open orders",
+   "detail": "Above the limit of 4.",
+   "action": "Move orders to a supervisor with spare capacity.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "OVERBOOK-T-01",
+   "severity": "warning",
+   "type": "post",
+   "zone": "Manhattan",
+   "title": "Elena Marquez holds 2 posts this week",
+   "detail": "Manhattan day supervisor; Brooklyn day supervisor.",
+   "action": "Add a supervisor or widen another person's zones so posts are not stacked.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "OVERBOOK-T-04",
+   "severity": "warning",
+   "type": "post",
+   "zone": "Manhattan",
+   "title": "Victor Salinas holds 2 posts this week",
+   "detail": "Queens night duty; Manhattan on-call.",
+   "action": "Add a supervisor or widen another person's zones so posts are not stacked.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "SITE-S-0002",
+   "severity": "warning",
+   "type": "site",
+   "zone": "Long Island",
+   "title": "Deep clean due: Calder Distribution Center",
+   "detail": "Last major service 2026-03-12.",
+   "action": "Schedule the work.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "SITE-S-0004",
+   "severity": "warning",
+   "type": "site",
+   "zone": "Brooklyn",
+   "title": "Supplies low: Fenwick Office Park",
+   "detail": "Last major service 2025-09-30.",
+   "action": "Schedule the work.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "SITE-S-0005",
+   "severity": "warning",
+   "type": "site",
+   "zone": "Brooklyn",
+   "title": "Deep clean due: Alder Office Park",
+   "detail": "Last major service 2025-09-11.",
+   "action": "Schedule the work.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "SITE-S-0011",
+   "severity": "warning",
+   "type": "site",
+   "zone": "Bronx",
+   "title": "Supplies low: Calder Distribution Center",
+   "detail": "Last major service 2025-09-09.",
+   "action": "Schedule the work.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "SITE-S-0015",
+   "severity": "warning",
+   "type": "site",
+   "zone": "Manhattan",
+   "title": "Deep clean due: Hollis Distribution Center",
+   "detail": "Last major service 2026-08-30.",
+   "action": "Schedule the work.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "SITE-S-0017",
+   "severity": "warning",
+   "type": "site",
+   "zone": "Long Island",
+   "title": "Deep clean due: Alder Plaza",
+   "detail": "Last major service 2025-03-01.",
+   "action": "Schedule the work.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "SITE-S-0018",
+   "severity": "warning",
+   "type": "site",
+   "zone": "Brooklyn",
+   "title": "Deep clean due: Garrow Gardens",
+   "detail": "Last major service 2025-05-09.",
+   "action": "Schedule the work.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "WO-LATE-WO-1003",
+   "severity": "warning",
+   "type": "order",
+   "zone": "New Jersey",
+   "title": "Overdue: WO-1003 · Roof drain and gutter · Dunmore Plaza",
+   "detail": "Normal priority, 1 day(s) late. Assigned to Elena Marquez.",
+   "action": "Close it, reschedule it or reassign it today.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "WO-LATE-WO-1004",
+   "severity": "warning",
+   "type": "order",
+   "zone": "Manhattan",
+   "title": "Overdue: WO-1004 · Pre-inspection walkthrough · Hollis Distribution Center",
+   "detail": "Normal priority, 2 day(s) late. Assigned to Victor Salinas.",
+   "action": "Close it, reschedule it or reassign it today.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "WO-UNASSIGNED-WO-1005",
+   "severity": "warning",
+   "type": "order",
+   "zone": "Manhattan",
+   "title": "Unassigned: WO-1005 · Floor strip and wax · Ellery Court",
+   "detail": "Normal priority, due 2026-12-11.",
+   "action": "Assign it (see suggested assignments).",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "AUDIT-Bronx",
+   "severity": "info",
+   "type": "site",
+   "zone": "Bronx",
+   "title": "5 site(s) in Bronx without a supplies audit in 180+ days",
+   "detail": "Alder Senior Residence, Calder Office Park, Fenwick Market, Fenwick Senior Residence…",
+   "action": "Schedule the audit on the next visit.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "AUDIT-Brooklyn",
+   "severity": "info",
+   "type": "site",
+   "zone": "Brooklyn",
+   "title": "5 site(s) in Brooklyn without a supplies audit in 180+ days",
+   "detail": "Fenwick Office Park, Hollis Market, Garrow Gardens, Dunmore Elementary…",
+   "action": "Schedule the audit on the next visit.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "AUDIT-Long Island",
+   "severity": "info",
+   "type": "site",
+   "zone": "Long Island",
+   "title": "1 site(s) in Long Island without a supplies audit in 180+ days",
+   "detail": "Calder Distribution Center",
+   "action": "Schedule the audit on the next visit.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "AUDIT-Manhattan",
+   "severity": "info",
+   "type": "site",
+   "zone": "Manhattan",
+   "title": "6 site(s) in Manhattan without a supplies audit in 180+ days",
+   "detail": "Ellery Senior Residence, Ellery Court, Hollis Distribution Center, Ellery High School…",
+   "action": "Schedule the audit on the next visit.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "AUDIT-New Jersey",
+   "severity": "info",
+   "type": "site",
+   "zone": "New Jersey",
+   "title": "3 site(s) in New Jersey without a supplies audit in 180+ days",
+   "detail": "Dunmore Office Park, Dunmore Office Park, Ellery Senior Residence",
+   "action": "Schedule the audit on the next visit.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "AUDIT-Queens",
+   "severity": "info",
+   "type": "site",
+   "zone": "Queens",
+   "title": "1 site(s) in Queens without a supplies audit in 180+ days",
+   "detail": "Dunmore High School",
+   "action": "Schedule the audit on the next visit.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "AUDIT-Staten Island",
+   "severity": "info",
+   "type": "site",
+   "zone": "Staten Island",
+   "title": "3 site(s) in Staten Island without a supplies audit in 180+ days",
+   "detail": "Brook Market, Calder Court, Dunmore Distribution Center",
+   "action": "Schedule the audit on the next visit.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "AUDIT-Westchester",
+   "severity": "info",
+   "type": "site",
+   "zone": "Westchester",
+   "title": "3 site(s) in Westchester without a supplies audit in 180+ days",
+   "detail": "Dunmore Municipal Annex, Hollis Court, Dunmore Office Park",
+   "action": "Schedule the audit on the next visit.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "SPOF-Bronx",
+   "severity": "info",
+   "type": "coverage",
+   "zone": "Bronx",
+   "title": "Bronx depends on one person (Nina Okafor)",
+   "detail": "6 site(s). Any absence leaves the area uncovered.",
+   "action": "Name a backup supervisor.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "SPOF-Long Island",
+   "severity": "info",
+   "type": "coverage",
+   "zone": "Long Island",
+   "title": "Long Island depends on one person (Jorge Palacios)",
+   "detail": "2 site(s). Any absence leaves the area uncovered.",
+   "action": "Name a backup supervisor.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "SPOF-Staten Island",
+   "severity": "info",
+   "type": "coverage",
+   "zone": "Staten Island",
+   "title": "Staten Island depends on one person (Amira Haddad)",
+   "detail": "4 site(s). Any absence leaves the area uncovered.",
+   "action": "Name a backup supervisor.",
+   "since": "2026-12-02",
+   "days_open": 0
+  },
+  {
+   "key": "SPOF-Westchester",
+   "severity": "info",
+   "type": "coverage",
+   "zone": "Westchester",
+   "title": "Westchester depends on one person (Nina Okafor)",
+   "detail": "3 site(s). Any absence leaves the area uncovered.",
+   "action": "Name a backup supervisor.",
+   "since": "2026-12-02",
+   "days_open": 0
+  }
+ ],
+ "changes": {
+  "new": [],
+  "new_detail": [],
+  "resolved": [],
+  "first_run": false
+ },
+ "tasks": {
+  "workload": [
+   {
+    "id": "T-01",
+    "name": "Elena Marquez",
+    "role": "Operations manager",
+    "zones": [
+     "Manhattan",
+     "Brooklyn"
+    ],
+    "shift": "Day",
+    "status": "On job",
+    "open": 5,
+    "urgent": 2,
+    "overdue": 2,
+    "load": 10
+   },
+   {
+    "id": "T-03",
+    "name": "Nina Okafor",
+    "role": "Site supervisor",
+    "zones": [
+     "Bronx",
+     "Westchester"
+    ],
+    "shift": "On call",
+    "status": "On job",
+    "open": 3,
+    "urgent": 1,
+    "overdue": 0,
+    "load": 5
+   },
+   {
+    "id": "T-04",
+    "name": "Victor Salinas",
+    "role": "Operations manager",
+    "zones": [
+     "Manhattan",
+     "Queens"
+    ],
+    "shift": "On call",
+    "status": "Off shift",
+    "open": 2,
+    "urgent": 0,
+    "overdue": 1,
+    "load": 3
+   },
+   {
+    "id": "T-02",
+    "name": "Jorge Palacios",
+    "role": "Night supervisor",
+    "zones": [
+     "Queens",
+     "Long Island"
+    ],
+    "shift": "On call",
+    "status": "On job",
+    "open": 1,
+    "urgent": 0,
+    "overdue": 0,
+    "load": 2
+   },
+   {
+    "id": "T-05",
+    "name": "Amira Haddad",
+    "role": "Operations manager",
+    "zones": [
+     "Brooklyn",
+     "Staten Island"
+    ],
+    "shift": "On call",
+    "status": "On call",
+    "open": 1,
+    "urgent": 0,
+    "overdue": 0,
+    "load": 2
+   }
+  ],
+  "orders": [
+   {
+    "id": "WO-1002",
+    "client": "Alder Senior Residence",
+    "zone": "Bronx",
+    "type": "Deep sanitation",
+    "priority": "Urgent",
+    "due_date": "2026-11-27",
+    "days_to_due": -5,
+    "technician_id": "T-01",
+    "technician": "Elena Marquez",
+    "status": "Scheduled",
+    "tasks": [
+     "Complete the main work",
+     "Photograph the result",
+     "Confirm access with the client",
+     "Inspect the site or equipment"
+    ]
+   },
+   {
+    "id": "WO-1013",
+    "client": "Fenwick Market",
+    "zone": "Bronx",
+    "type": "Roof drain and gutter",
+    "priority": "Urgent",
+    "due_date": "2026-12-11",
+    "days_to_due": 9,
+    "technician_id": null,
+    "technician": null,
+    "status": "Unassigned",
+    "tasks": [
+     "Report to the manager",
+     "Test that everything works",
+     "Complete the main work",
+     "Photograph the result"
+    ]
+   },
+   {
+    "id": "WO-1012",
+    "client": "Calder Office Park",
+    "zone": "Bronx",
+    "type": "Window cleaning",
+    "priority": "Urgent",
+    "due_date": "2026-12-12",
+    "days_to_due": 10,
+    "technician_id": "T-01",
+    "technician": "Elena Marquez",
+    "status": "In progress",
+    "tasks": [
+     "Report to the manager",
+     "Test that everything works",
+     "Photograph the result"
+    ]
+   },
+   {
+    "id": "WO-1011",
+    "client": "Alder Office Park",
+    "zone": "Brooklyn",
+    "type": "Window cleaning",
+    "priority": "Urgent",
+    "due_date": "2026-12-13",
+    "days_to_due": 11,
+    "technician_id": "T-03",
+    "technician": "Nina Okafor",
+    "status": "In progress",
+    "tasks": [
+     "Photograph the result",
+     "Test that everything works",
+     "Confirm access with the client"
+    ]
+   },
+   {
+    "id": "WO-1014",
+    "client": "Calder Distribution Center",
+    "zone": "Long Island",
+    "type": "Roof drain and gutter",
+    "priority": "High",
+    "due_date": "2026-12-03",
+    "days_to_due": 1,
+    "technician_id": "T-01",
+    "technician": "Elena Marquez",
+    "status": "In progress",
+    "tasks": [
+     "Report to the manager",
+     "Complete the main work",
+     "Photograph the result",
+     "Inspect the site or equipment"
+    ]
+   },
+   {
+    "id": "WO-1001",
+    "client": "Dunmore Office Park",
+    "zone": "New Jersey",
+    "type": "Roof drain and gutter",
+    "priority": "High",
+    "due_date": "2026-12-04",
+    "days_to_due": 2,
+    "technician_id": "T-04",
+    "technician": "Victor Salinas",
+    "status": "In progress",
+    "tasks": [
+     "Complete the main work",
+     "Test that everything works",
+     "Photograph the result",
+     "Report to the manager"
+    ]
+   },
+   {
+    "id": "WO-1006",
+    "client": "Garrow Gardens",
+    "zone": "Brooklyn",
+    "type": "Roof drain and gutter",
+    "priority": "High",
+    "due_date": "2026-12-04",
+    "days_to_due": 2,
+    "technician_id": "T-05",
+    "technician": "Amira Haddad",
+    "status": "In progress",
+    "tasks": [
+     "Complete the main work",
+     "Inspect the site or equipment",
+     "Confirm access with the client",
+     "Photograph the result"
+    ]
+   },
+   {
+    "id": "WO-1010",
+    "client": "Garrow Gardens",
+    "zone": "Brooklyn",
+    "type": "Window cleaning",
+    "priority": "High",
+    "due_date": "2026-12-10",
+    "days_to_due": 8,
+    "technician_id": "T-02",
+    "technician": "Jorge Palacios",
+    "status": "Scheduled",
+    "tasks": [
+     "Confirm access with the client",
+     "Inspect the site or equipment",
+     "Report to the manager"
+    ]
+   },
+   {
+    "id": "WO-1004",
+    "client": "Hollis Distribution Center",
+    "zone": "Manhattan",
+    "type": "Pre-inspection walkthrough",
+    "priority": "Normal",
+    "due_date": "2026-11-30",
+    "days_to_due": -2,
+    "technician_id": "T-04",
+    "technician": "Victor Salinas",
+    "status": "In progress",
+    "tasks": [
+     "Report to the manager",
+     "Inspect the site or equipment",
+     "Complete the main work",
+     "Confirm access with the client",
+     "Photograph the result"
+    ]
+   },
+   {
+    "id": "WO-1003",
+    "client": "Dunmore Plaza",
+    "zone": "New Jersey",
+    "type": "Roof drain and gutter",
+    "priority": "Normal",
+    "due_date": "2026-12-01",
+    "days_to_due": -1,
+    "technician_id": "T-01",
+    "technician": "Elena Marquez",
+    "status": "In progress",
+    "tasks": [
+     "Complete the main work",
+     "Test that everything works",
+     "Report to the manager"
+    ]
+   },
+   {
+    "id": "WO-1005",
+    "client": "Ellery Court",
+    "zone": "Manhattan",
+    "type": "Floor strip and wax",
+    "priority": "Normal",
+    "due_date": "2026-12-11",
+    "days_to_due": 9,
+    "technician_id": null,
+    "technician": null,
+    "status": "Unassigned",
+    "tasks": [
+     "Confirm access with the client",
+     "Inspect the site or equipment",
+     "Complete the main work",
+     "Report to the manager"
+    ]
+   },
+   {
+    "id": "WO-1008",
+    "client": "Ellery Market",
+    "zone": "Staten Island",
+    "type": "Deep sanitation",
+    "priority": "Normal",
+    "due_date": "2026-12-11",
+    "days_to_due": 9,
+    "technician_id": "T-01",
+    "technician": "Elena Marquez",
+    "status": "Scheduled",
+    "tasks": [
+     "Test that everything works",
+     "Report to the manager",
+     "Confirm access with the client"
+    ]
+   },
+   {
+    "id": "WO-1007",
+    "client": "Hollis Market",
+    "zone": "Brooklyn",
+    "type": "Roof drain and gutter",
+    "priority": "Normal",
+    "due_date": "2026-12-13",
+    "days_to_due": 11,
+    "technician_id": "T-03",
+    "technician": "Nina Okafor",
+    "status": "Scheduled",
+    "tasks": [
+     "Confirm access with the client",
+     "Report to the manager",
+     "Complete the main work"
+    ]
+   },
+   {
+    "id": "WO-1009",
+    "client": "Dunmore Office Park",
+    "zone": "Westchester",
+    "type": "Roof drain and gutter",
+    "priority": "Normal",
+    "due_date": "2026-12-13",
+    "days_to_due": 11,
+    "technician_id": "T-03",
+    "technician": "Nina Okafor",
+    "status": "Scheduled",
+    "tasks": [
+     "Photograph the result",
+     "Report to the manager",
+     "Complete the main work"
+    ]
+   }
+  ],
+  "suggestions": [
+   {
+    "order_id": "WO-1002",
+    "client_id": "S-0009",
+    "client": "Alder Senior Residence",
+    "zone": "Bronx",
+    "type": "Deep sanitation",
+    "priority": "Urgent",
+    "due_date": "2026-11-27",
+    "current": "T-01",
+    "reason": "assigned outside coverage area",
+    "suggested": "T-03",
+    "suggested_name": "Nina Okafor",
+    "alternatives": [],
+    "outside_zone": false
+   },
+   {
+    "order_id": "WO-1013",
+    "client_id": "S-0020",
+    "client": "Fenwick Market",
+    "zone": "Bronx",
+    "type": "Roof drain and gutter",
+    "priority": "Urgent",
+    "due_date": "2026-12-11",
+    "current": null,
+    "reason": "unassigned",
+    "suggested": "T-03",
+    "suggested_name": "Nina Okafor",
+    "alternatives": [],
+    "outside_zone": false
+   },
+   {
+    "order_id": "WO-1012",
+    "client_id": "S-0014",
+    "client": "Calder Office Park",
+    "zone": "Bronx",
+    "type": "Window cleaning",
+    "priority": "Urgent",
+    "due_date": "2026-12-12",
+    "current": "T-01",
+    "reason": "assigned outside coverage area",
+    "suggested": "T-03",
+    "suggested_name": "Nina Okafor",
+    "alternatives": [],
+    "outside_zone": false
+   },
+   {
+    "order_id": "WO-1011",
+    "client_id": "S-0005",
+    "client": "Alder Office Park",
+    "zone": "Brooklyn",
+    "type": "Window cleaning",
+    "priority": "Urgent",
+    "due_date": "2026-12-13",
+    "current": "T-03",
+    "reason": "assigned outside coverage area",
+    "suggested": "T-05",
+    "suggested_name": "Amira Haddad",
+    "alternatives": [
+     "T-01"
+    ],
+    "outside_zone": false
+   },
+   {
+    "order_id": "WO-1014",
+    "client_id": "S-0002",
+    "client": "Calder Distribution Center",
+    "zone": "Long Island",
+    "type": "Roof drain and gutter",
+    "priority": "High",
+    "due_date": "2026-12-03",
+    "current": "T-01",
+    "reason": "assigned outside coverage area",
+    "suggested": "T-02",
+    "suggested_name": "Jorge Palacios",
+    "alternatives": [],
+    "outside_zone": false
+   },
+   {
+    "order_id": "WO-1001",
+    "client_id": "S-0001",
+    "client": "Dunmore Office Park",
+    "zone": "New Jersey",
+    "type": "Roof drain and gutter",
+    "priority": "High",
+    "due_date": "2026-12-04",
+    "current": "T-04",
+    "reason": "assigned outside coverage area",
+    "suggested": "T-02",
+    "suggested_name": "Jorge Palacios",
+    "alternatives": [
+     "T-05",
+     "T-01"
+    ],
+    "outside_zone": true
+   },
+   {
+    "order_id": "WO-1010",
+    "client_id": "S-0018",
+    "client": "Garrow Gardens",
+    "zone": "Brooklyn",
+    "type": "Window cleaning",
+    "priority": "High",
+    "due_date": "2026-12-10",
+    "current": "T-02",
+    "reason": "assigned outside coverage area",
+    "suggested": "T-05",
+    "suggested_name": "Amira Haddad",
+    "alternatives": [
+     "T-01"
+    ],
+    "outside_zone": false
+   },
+   {
+    "order_id": "WO-1003",
+    "client_id": "S-0022",
+    "client": "Dunmore Plaza",
+    "zone": "New Jersey",
+    "type": "Roof drain and gutter",
+    "priority": "Normal",
+    "due_date": "2026-12-01",
+    "current": "T-01",
+    "reason": "assigned outside coverage area",
+    "suggested": "T-02",
+    "suggested_name": "Jorge Palacios",
+    "alternatives": [
+     "T-05",
+     "T-01"
+    ],
+    "outside_zone": true
+   },
+   {
+    "order_id": "WO-1005",
+    "client_id": "S-0012",
+    "client": "Ellery Court",
+    "zone": "Manhattan",
+    "type": "Floor strip and wax",
+    "priority": "Normal",
+    "due_date": "2026-12-11",
+    "current": null,
+    "reason": "unassigned",
+    "suggested": "T-01",
+    "suggested_name": "Elena Marquez",
+    "alternatives": [
+     "T-04"
+    ],
+    "outside_zone": false
+   },
+   {
+    "order_id": "WO-1008",
+    "client_id": "S-0006",
+    "client": "Ellery Market",
+    "zone": "Staten Island",
+    "type": "Deep sanitation",
+    "priority": "Normal",
+    "due_date": "2026-12-11",
+    "current": "T-01",
+    "reason": "assigned outside coverage area",
+    "suggested": "T-05",
+    "suggested_name": "Amira Haddad",
+    "alternatives": [],
+    "outside_zone": false
+   },
+   {
+    "order_id": "WO-1007",
+    "client_id": "S-0013",
+    "client": "Hollis Market",
+    "zone": "Brooklyn",
+    "type": "Roof drain and gutter",
+    "priority": "Normal",
+    "due_date": "2026-12-13",
+    "current": "T-03",
+    "reason": "assigned outside coverage area",
+    "suggested": "T-05",
+    "suggested_name": "Amira Haddad",
+    "alternatives": [
+     "T-01"
+    ],
+    "outside_zone": false
+   }
+  ]
+ },
+ "rotation": {
+  "weeks": [
+   "2026-11-30",
+   "2026-12-07",
+   "2026-12-14",
+   "2026-12-21"
+  ],
+  "rows": [
+   {
+    "id": "P-01",
+    "zone": "Manhattan",
+    "name": "Manhattan day supervisor",
+    "shift": "Day",
+    "min_staff": "1",
+    "required_credential": "Chemical safety (HazCom)",
+    "priority": "High",
+    "eligible_now": [
+     "Elena Marquez",
+     "Victor Salinas"
+    ],
+    "cells": [
+     {
+      "week": "2026-11-30",
+      "technician_id": "T-01",
+      "status": "ok",
+      "note": ""
+     },
+     {
+      "week": "2026-12-07",
+      "technician_id": "T-01",
+      "status": "ok",
+      "note": ""
+     },
+     {
+      "week": "2026-12-14",
+      "technician_id": "T-01",
+      "status": "ok",
+      "note": ""
+     },
+     {
+      "week": "2026-12-21",
+      "technician_id": "T-01",
+      "status": "ok",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "P-02",
+    "zone": "Brooklyn",
+    "name": "Brooklyn day supervisor",
+    "shift": "Day",
+    "min_staff": "1",
+    "required_credential": "Chemical safety (HazCom)",
+    "priority": "High",
+    "eligible_now": [
+     "Elena Marquez",
+     "Amira Haddad"
+    ],
+    "cells": [
+     {
+      "week": "2026-11-30",
+      "technician_id": "T-01",
+      "status": "warn",
+      "note": "double-booked"
+     },
+     {
+      "week": "2026-12-07",
+      "technician_id": "T-01",
+      "status": "warn",
+      "note": "double-booked"
+     },
+     {
+      "week": "2026-12-14",
+      "technician_id": "T-01",
+      "status": "warn",
+      "note": "double-booked"
+     },
+     {
+      "week": "2026-12-21",
+      "technician_id": "T-01",
+      "status": "warn",
+      "note": "double-booked"
+     }
+    ]
+   },
+   {
+    "id": "P-03",
+    "zone": "Queens",
+    "name": "Queens night duty",
+    "shift": "On call",
+    "min_staff": "1",
+    "required_credential": "",
+    "priority": "Normal",
+    "eligible_now": [
+     "Jorge Palacios",
+     "Victor Salinas"
+    ],
+    "cells": [
+     {
+      "week": "2026-11-30",
+      "technician_id": "T-04",
+      "status": "ok",
+      "note": ""
+     },
+     {
+      "week": "2026-12-07",
+      "technician_id": "T-04",
+      "status": "ok",
+      "note": ""
+     },
+     {
+      "week": "2026-12-14",
+      "technician_id": "T-04",
+      "status": "ok",
+      "note": ""
+     },
+     {
+      "week": "2026-12-21",
+      "technician_id": "T-04",
+      "status": "ok",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "P-04",
+    "zone": "Bronx",
+    "name": "Bronx day supervisor",
+    "shift": "Day",
+    "min_staff": "1",
+    "required_credential": "School site clearance",
+    "priority": "Normal",
+    "eligible_now": [],
+    "cells": [
+     {
+      "week": "2026-11-30",
+      "technician_id": null,
+      "status": "gap",
+      "note": "no eligible supervisor"
+     },
+     {
+      "week": "2026-12-07",
+      "technician_id": null,
+      "status": "gap",
+      "note": "no eligible supervisor"
+     },
+     {
+      "week": "2026-12-14",
+      "technician_id": null,
+      "status": "gap",
+      "note": "no eligible supervisor"
+     },
+     {
+      "week": "2026-12-21",
+      "technician_id": null,
+      "status": "gap",
+      "note": "no eligible supervisor"
+     }
+    ]
+   },
+   {
+    "id": "P-05",
+    "zone": "Westchester",
+    "name": "Westchester on-call",
+    "shift": "On call",
+    "min_staff": "1",
+    "required_credential": "",
+    "priority": "Normal",
+    "eligible_now": [
+     "Nina Okafor"
+    ],
+    "cells": [
+     {
+      "week": "2026-11-30",
+      "technician_id": "T-03",
+      "status": "ok",
+      "note": ""
+     },
+     {
+      "week": "2026-12-07",
+      "technician_id": "T-03",
+      "status": "ok",
+      "note": ""
+     },
+     {
+      "week": "2026-12-14",
+      "technician_id": "T-03",
+      "status": "ok",
+      "note": ""
+     },
+     {
+      "week": "2026-12-21",
+      "technician_id": "T-03",
+      "status": "ok",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "P-06",
+    "zone": "Staten Island",
+    "name": "Staten Island on-call",
+    "shift": "On call",
+    "min_staff": "1",
+    "required_credential": "Infection control (senior care)",
+    "priority": "High",
+    "eligible_now": [
+     "Amira Haddad"
+    ],
+    "cells": [
+     {
+      "week": "2026-11-30",
+      "technician_id": "T-05",
+      "status": "ok",
+      "note": ""
+     },
+     {
+      "week": "2026-12-07",
+      "technician_id": "T-05",
+      "status": "ok",
+      "note": ""
+     },
+     {
+      "week": "2026-12-14",
+      "technician_id": "T-05",
+      "status": "ok",
+      "note": ""
+     },
+     {
+      "week": "2026-12-21",
+      "technician_id": "T-05",
+      "status": "ok",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "P-07",
+    "zone": "Long Island",
+    "name": "Long Island night duty",
+    "shift": "On call",
+    "min_staff": "1",
+    "required_credential": "Chemical safety (HazCom)",
+    "priority": "Normal",
+    "eligible_now": [
+     "Jorge Palacios"
+    ],
+    "cells": [
+     {
+      "week": "2026-11-30",
+      "technician_id": "T-02",
+      "status": "ok",
+      "note": ""
+     },
+     {
+      "week": "2026-12-07",
+      "technician_id": "T-02",
+      "status": "ok",
+      "note": ""
+     },
+     {
+      "week": "2026-12-14",
+      "technician_id": "T-02",
+      "status": "ok",
+      "note": ""
+     },
+     {
+      "week": "2026-12-21",
+      "technician_id": "T-02",
+      "status": "ok",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "P-08",
+    "zone": "New Jersey",
+    "name": "New Jersey day supervisor",
+    "shift": "Day",
+    "min_staff": "1",
+    "required_credential": "",
+    "priority": "High",
+    "eligible_now": [],
+    "cells": [
+     {
+      "week": "2026-11-30",
+      "technician_id": null,
+      "status": "gap",
+      "note": "no eligible supervisor"
+     },
+     {
+      "week": "2026-12-07",
+      "technician_id": null,
+      "status": "gap",
+      "note": "no eligible supervisor"
+     },
+     {
+      "week": "2026-12-14",
+      "technician_id": null,
+      "status": "gap",
+      "note": "no eligible supervisor"
+     },
+     {
+      "week": "2026-12-21",
+      "technician_id": null,
+      "status": "gap",
+      "note": "no eligible supervisor"
+     }
+    ]
+   },
+   {
+    "id": "P-09",
+    "zone": "Manhattan",
+    "name": "Manhattan on-call",
+    "shift": "On call",
+    "min_staff": "1",
+    "required_credential": "",
+    "priority": "Normal",
+    "eligible_now": [
+     "Elena Marquez",
+     "Victor Salinas"
+    ],
+    "cells": [
+     {
+      "week": "2026-11-30",
+      "technician_id": "T-04",
+      "status": "warn",
+      "note": "double-booked"
+     },
+     {
+      "week": "2026-12-07",
+      "technician_id": "T-04",
+      "status": "warn",
+      "note": "double-booked"
+     },
+     {
+      "week": "2026-12-14",
+      "technician_id": "T-04",
+      "status": "warn",
+      "note": "double-booked"
+     },
+     {
+      "week": "2026-12-21",
+      "technician_id": "T-04",
+      "status": "warn",
+      "note": "double-booked"
+     }
+    ]
+   }
+  ],
+  "fairness": {
+   "T-05": 4,
+   "T-03": 4,
+   "T-02": 4,
+   "T-01": 8,
+   "T-04": 8
+  }
+ },
+ "compliance": {
+  "techs": [
+   {
+    "id": "T-01",
+    "name": "Elena Marquez",
+    "zones": [
+     "Manhattan",
+     "Brooklyn"
+    ],
+    "credentials": [
+     {
+      "name": "School site clearance",
+      "expires_on": "2027-01-21",
+      "days_left": 50,
+      "status": "expiring"
+     },
+     {
+      "name": "Chemical safety (HazCom)",
+      "expires_on": "2027-09-30",
+      "days_left": 302,
+      "status": "valid"
+     },
+     {
+      "name": "Infection control (senior care)",
+      "expires_on": "2027-09-30",
+      "days_left": 302,
+      "status": "valid"
+     }
+    ],
+    "valid_pct": 100.0
+   },
+   {
+    "id": "T-02",
+    "name": "Jorge Palacios",
+    "zones": [
+     "Queens",
+     "Long Island"
+    ],
+    "credentials": [
+     {
+      "name": "Chemical safety (HazCom)",
+      "expires_on": "2026-12-29",
+      "days_left": 27,
+      "status": "expiring"
+     },
+     {
+      "name": "Infection control (senior care)",
+      "expires_on": "2027-01-21",
+      "days_left": 50,
+      "status": "expiring"
+     },
+     {
+      "name": "School site clearance",
+      "expires_on": "2028-01-08",
+      "days_left": 402,
+      "status": "valid"
+     }
+    ],
+    "valid_pct": 100.0
+   },
+   {
+    "id": "T-03",
+    "name": "Nina Okafor",
+    "zones": [
+     "Bronx",
+     "Westchester"
+    ],
+    "credentials": [
+     {
+      "name": "Chemical safety (HazCom)",
+      "expires_on": "2027-04-03",
+      "days_left": 122,
+      "status": "valid"
+     },
+     {
+      "name": "Infection control (senior care)",
+      "expires_on": "2027-06-22",
+      "days_left": 202,
+      "status": "valid"
+     },
+     {
+      "name": "OSHA 10-hour",
+      "expires_on": "2027-09-30",
+      "days_left": 302,
+      "status": "valid"
+     }
+    ],
+    "valid_pct": 100.0
+   },
+   {
+    "id": "T-04",
+    "name": "Victor Salinas",
+    "zones": [
+     "Manhattan",
+     "Queens"
+    ],
+    "credentials": [
+     {
+      "name": "Chemical safety (HazCom)",
+      "expires_on": "2026-12-29",
+      "days_left": 27,
+      "status": "expiring"
+     },
+     {
+      "name": "School site clearance",
+      "expires_on": "2026-12-29",
+      "days_left": 27,
+      "status": "expiring"
+     },
+     {
+      "name": "Infection control (senior care)",
+      "expires_on": "2028-01-08",
+      "days_left": 402,
+      "status": "valid"
+     }
+    ],
+    "valid_pct": 100.0
+   },
+   {
+    "id": "T-05",
+    "name": "Amira Haddad",
+    "zones": [
+     "Brooklyn",
+     "Staten Island"
+    ],
+    "credentials": [
+     {
+      "name": "Infection control (senior care)",
+      "expires_on": "2026-12-29",
+      "days_left": 27,
+      "status": "expiring"
+     },
+     {
+      "name": "Chemical safety (HazCom)",
+      "expires_on": "2026-12-29",
+      "days_left": 27,
+      "status": "expiring"
+     },
+     {
+      "name": "School site clearance",
+      "expires_on": "2027-09-30",
+      "days_left": 302,
+      "status": "valid"
+     }
+    ],
+    "valid_pct": 100.0
+   }
+  ],
+  "totals": {
+   "valid": 8,
+   "expiring": 7,
+   "critical": 0,
+   "expired": 0
+  },
+  "valid_pct": 100.0
+ },
+ "info": {
+  "events_30d": {
+   "Sanitation complaint": {
+    "events": 3,
+    "resolved": 3
+   },
+   "Shift coverage": {
+    "events": 4,
+    "resolved": 4
+   },
+   "Inspection finding": {
+    "events": 3,
+    "resolved": 3
+   },
+   "Violation risk": {
+    "events": 1,
+    "resolved": 1
+   },
+   "Repair / equipment": {
+    "events": 3,
+    "resolved": 3
+   }
+  },
+  "clients": [
+   {
+    "id": "S-0009",
+    "name": "Alder Senior Residence",
+    "zone": "Bronx",
+    "type": "Senior care facility",
+    "plan": "24/7 coverage",
+    "status": "OK",
+    "last_service_date": "2026-08-14",
+    "days_since_service": 110,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0011",
+    "name": "Calder Distribution Center",
+    "zone": "Bronx",
+    "type": "Warehouse",
+    "plan": "24/7 coverage",
+    "status": "Supplies low",
+    "last_service_date": "2025-09-09",
+    "days_since_service": 449,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0014",
+    "name": "Calder Office Park",
+    "zone": "Bronx",
+    "type": "Office / municipal",
+    "plan": "Daily service",
+    "status": "OK",
+    "last_service_date": "2025-08-10",
+    "days_since_service": 479,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0020",
+    "name": "Fenwick Market",
+    "zone": "Bronx",
+    "type": "Supermarket / food retail",
+    "plan": "Nightly service",
+    "status": "OK",
+    "last_service_date": "2026-03-03",
+    "days_since_service": 274,
+    "snow_duty": "no"
+   },
+   {
+    "id": "S-0021",
+    "name": "Fenwick Senior Residence",
+    "zone": "Bronx",
+    "type": "Senior care facility",
+    "plan": "24/7 coverage",
+    "status": "OK",
+    "last_service_date": "2026-09-10",
+    "days_since_service": 83,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0025",
+    "name": "Hollis Plaza",
+    "zone": "Bronx",
+    "type": "Residential building",
+    "plan": "24/7 coverage",
+    "status": "OK",
+    "last_service_date": "2026-05-15",
+    "days_since_service": 201,
+    "snow_duty": "no"
+   },
+   {
+    "id": "S-0005",
+    "name": "Alder Office Park",
+    "zone": "Brooklyn",
+    "type": "Office / municipal",
+    "plan": "24/7 coverage",
+    "status": "Deep clean due",
+    "last_service_date": "2025-09-11",
+    "days_since_service": 447,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0032",
+    "name": "Calder Distribution Center",
+    "zone": "Brooklyn",
+    "type": "Warehouse",
+    "plan": "24/7 coverage",
+    "status": "OK",
+    "last_service_date": "2025-07-18",
+    "days_since_service": 502,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0019",
+    "name": "Dunmore Elementary",
+    "zone": "Brooklyn",
+    "type": "School / university",
+    "plan": "24/7 coverage",
+    "status": "OK",
+    "last_service_date": "2025-11-03",
+    "days_since_service": 394,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0004",
+    "name": "Fenwick Office Park",
+    "zone": "Brooklyn",
+    "type": "Office / municipal",
+    "plan": "Daily service",
+    "status": "Supplies low",
+    "last_service_date": "2025-09-30",
+    "days_since_service": 428,
+    "snow_duty": "no"
+   },
+   {
+    "id": "S-0018",
+    "name": "Garrow Gardens",
+    "zone": "Brooklyn",
+    "type": "Residential building",
+    "plan": "24/7 coverage",
+    "status": "Deep clean due",
+    "last_service_date": "2025-05-09",
+    "days_since_service": 572,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0013",
+    "name": "Hollis Market",
+    "zone": "Brooklyn",
+    "type": "Supermarket / food retail",
+    "plan": "Nightly service",
+    "status": "OK",
+    "last_service_date": "2026-09-05",
+    "days_since_service": 88,
+    "snow_duty": "no"
+   },
+   {
+    "id": "S-0017",
+    "name": "Alder Plaza",
+    "zone": "Long Island",
+    "type": "Residential building",
+    "plan": "24/7 coverage",
+    "status": "Deep clean due",
+    "last_service_date": "2025-03-01",
+    "days_since_service": 641,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0002",
+    "name": "Calder Distribution Center",
+    "zone": "Long Island",
+    "type": "Warehouse",
+    "plan": "Daily service",
+    "status": "Deep clean due",
+    "last_service_date": "2026-03-12",
+    "days_since_service": 265,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0028",
+    "name": "Brook High School",
+    "zone": "Manhattan",
+    "type": "School / university",
+    "plan": "24/7 coverage",
+    "status": "OK",
+    "last_service_date": "2026-10-16",
+    "days_since_service": 47,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0012",
+    "name": "Ellery Court",
+    "zone": "Manhattan",
+    "type": "Residential building",
+    "plan": "24/7 coverage",
+    "status": "OK",
+    "last_service_date": "2026-01-18",
+    "days_since_service": 318,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0023",
+    "name": "Ellery High School",
+    "zone": "Manhattan",
+    "type": "School / university",
+    "plan": "Daily service",
+    "status": "Open violation",
+    "last_service_date": "2025-09-26",
+    "days_since_service": 432,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0008",
+    "name": "Ellery Senior Residence",
+    "zone": "Manhattan",
+    "type": "Senior care facility",
+    "plan": "24/7 coverage",
+    "status": "OK",
+    "last_service_date": "2025-04-03",
+    "days_since_service": 608,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0029",
+    "name": "Fenwick Municipal Annex",
+    "zone": "Manhattan",
+    "type": "Office / municipal",
+    "plan": "Nightly service",
+    "status": "OK",
+    "last_service_date": "2025-08-21",
+    "days_since_service": 468,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0015",
+    "name": "Hollis Distribution Center",
+    "zone": "Manhattan",
+    "type": "Warehouse",
+    "plan": "Daily service",
+    "status": "Deep clean due",
+    "last_service_date": "2026-08-30",
+    "days_since_service": 94,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0001",
+    "name": "Dunmore Office Park",
+    "zone": "New Jersey",
+    "type": "Office / municipal",
+    "plan": "Daily service",
+    "status": "OK",
+    "last_service_date": "2026-06-22",
+    "days_since_service": 163,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0007",
+    "name": "Dunmore Office Park",
+    "zone": "New Jersey",
+    "type": "Office / municipal",
+    "plan": "24/7 coverage",
+    "status": "OK",
+    "last_service_date": "2026-07-18",
+    "days_since_service": 137,
+    "snow_duty": "no"
+   },
+   {
+    "id": "S-0022",
+    "name": "Dunmore Plaza",
+    "zone": "New Jersey",
+    "type": "Residential building",
+    "plan": "Weekly + on call",
+    "status": "OK",
+    "last_service_date": "2025-12-21",
+    "days_since_service": 346,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0030",
+    "name": "Ellery Senior Residence",
+    "zone": "New Jersey",
+    "type": "Senior care facility",
+    "plan": "Weekly + on call",
+    "status": "OK",
+    "last_service_date": "2026-04-15",
+    "days_since_service": 231,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0026",
+    "name": "Dunmore High School",
+    "zone": "Queens",
+    "type": "School / university",
+    "plan": "Nightly service",
+    "status": "OK",
+    "last_service_date": "2026-04-27",
+    "days_since_service": 219,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0016",
+    "name": "Brook Market",
+    "zone": "Staten Island",
+    "type": "Supermarket / food retail",
+    "plan": "Daily service",
+    "status": "OK",
+    "last_service_date": "2025-11-19",
+    "days_since_service": 378,
+    "snow_duty": "no"
+   },
+   {
+    "id": "S-0024",
+    "name": "Calder Court",
+    "zone": "Staten Island",
+    "type": "Residential building",
+    "plan": "Daily service",
+    "status": "OK",
+    "last_service_date": "2025-01-13",
+    "days_since_service": 688,
+    "snow_duty": "no"
+   },
+   {
+    "id": "S-0031",
+    "name": "Dunmore Distribution Center",
+    "zone": "Staten Island",
+    "type": "Warehouse",
+    "plan": "24/7 coverage",
+    "status": "OK",
+    "last_service_date": "2026-09-30",
+    "days_since_service": 63,
+    "snow_duty": "no"
+   },
+   {
+    "id": "S-0006",
+    "name": "Ellery Market",
+    "zone": "Staten Island",
+    "type": "Supermarket / food retail",
+    "plan": "Daily service",
+    "status": "OK",
+    "last_service_date": "2026-08-03",
+    "days_since_service": 121,
+    "snow_duty": "yes"
+   },
+   {
+    "id": "S-0003",
+    "name": "Dunmore Municipal Annex",
+    "zone": "Westchester",
+    "type": "Office / municipal",
+    "plan": "24/7 coverage",
+    "status": "OK",
+    "last_service_date": "2025-08-03",
+    "days_since_service": 486,
+    "snow_duty": "no"
+   },
+   {
+    "id": "S-0027",
+    "name": "Dunmore Office Park",
+    "zone": "Westchester",
+    "type": "Office / municipal",
+    "plan": "Nightly service",
+    "status": "OK",
+    "last_service_date": "2026-01-01",
+    "days_since_service": 335,
+    "snow_duty": "no"
+   },
+   {
+    "id": "S-0010",
+    "name": "Hollis Court",
+    "zone": "Westchester",
+    "type": "Residential building",
+    "plan": "24/7 coverage",
+    "status": "OK",
+    "last_service_date": "2026-06-10",
+    "days_since_service": 175,
+    "snow_duty": "yes"
+   }
+  ]
+ },
+ "history": [
+  {
+   "date": "2026-12-02",
+   "overall": 79.4,
+   "zones": {
+    "Bronx": 80.9,
+    "Brooklyn": 85.5,
+    "Long Island": 66.6,
+    "Manhattan": 84.8,
+    "New Jersey": 47.0,
+    "Queens": 95.5,
+    "Staten Island": 88.0,
+    "Westchester": 88.0
+   },
+   "critical": 7,
+   "warning": 28
+  }
+ ],
+ "briefing": {
+  "subject": "[Readiness] 79.4 Ready - 7 critical",
+  "text": "Readiness 2026-12-02: 79.4 - Ready\n7 critical, 28 warning alert(s).\nTop critical:\n  ! No supervisor based in New Jersey - 4 site(s) have nobody assigned to the area.\n  ! New Jersey is at 47.0 (Act this week) - Weakest factor: coverage.\n  ! Post unfilled: Bronx day supervisor - No eligible supervisor now; first gap week of 2026-11-30 (4 of 4 weeks). Requires: School site clearance.\n  ! Post unfilled: New Jersey day supervisor - No eligible supervisor now; first gap week of 2026-11-30 (4 of 4 weeks).\n  ! Open violation: Ellery High School - A violation is open at this site.\n  ! Overdue: WO-1002 · Deep sanitation · Alder Senior Residence - Urgent priority, 5 day(s) late. Assigned to Elena Marquez.\nSuggested assignments:\n  > WO-1002 (Urgent) -> Nina Okafor\n  > WO-1013 (Urgent) -> Nina Okafor\n  > WO-1012 (Urgent) -> Nina Okafor\n  > WO-1011 (Urgent) -> Amira Haddad\n  > WO-1014 (High) -> Jorge Palacios",
+  "new_critical": [],
+  "has_new_critical": false
+ }
+}

@@ -44,6 +44,7 @@
   <div class="btns">
     <a class="btn primary" href="templates/field_ops_blank_template.xlsx">Download blank template (.xlsx)</a>
     <a class="btn" href="sample_data/field_ops_sample_data.xlsx">Sample data (.xlsx)</a>
+    <a class="btn" href="app/">Open the live command view</a>
     <a class="btn" href="https://github.com/chavobutassi/field-ops-readiness-template">View on GitHub</a>
   </div>
 
@@ -78,6 +79,9 @@
     <a class="card" href="docs/weekly_routine.md" style="text-decoration:none"><b>Weekly routine</b><span>A 30-minute routine a new supervisor can follow.</span></a>
     <a class="card" href="docs/pilot_protocol_90_days.md" style="text-decoration:none"><b>90-day pilot</b><span>Baseline, weekly measures and targets.</span></a>
   </div>
+
+  <h2>It runs every day</h2>
+  <p>A small engine on GitHub Actions recalculates the index each morning, raises alerts when something changes (a post without cover, a certificate about to expire, an overdue order), suggests who should take unassigned work, builds a four-week rotation and updates the <a href="app/">command view</a> for the director. Alerts can also reach e-mail, Telegram or GitHub Issues. <a href="docs/automation.md">How it works</a>.</p>
 
   <h2>Design principles</h2>
   <p><b>Open formats</b> (CSV and plain Excel, no lock-in). <b>Replicable</b> in an afternoon. <b>Privacy first</b>: no personal identifiers or sensitive records in the tables. <b>Measure, then decide</b>: every number can be checked against your own records. All sample data is simulated.</p>

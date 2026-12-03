@@ -57,3 +57,8 @@ GitHub: [chavobutassi](https://github.com/chavobutassi). Portfolio: [cjbutassi-d
 ## License
 
 MIT. See `LICENSE`.
+
+
+## Live command view (v0.2)
+
+`app/` is a one-page command view for the director or chief: readiness by zone, alerts, task distribution, posts and rotation, credential compliance. `engine/run.py` rebuilds it every day through GitHub Actions from the CSV tables in `data/`, and can notify by e-mail, Telegram or GitHub Issues. See [docs/automation.md](docs/automation.md). The sample data is simulated and its dates are shifted to today (`"mode": "demo"`).

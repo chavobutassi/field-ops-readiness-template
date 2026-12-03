@@ -1,0 +1,10 @@
+id,zone,name,shift,min_staff,required_credential,priority
+P-01,Manhattan,Manhattan day supervisor,Day,1,Chemical safety (HazCom),High
+P-02,Brooklyn,Brooklyn day supervisor,Day,1,Chemical safety (HazCom),High
+P-03,Queens,Queens night duty,On call,1,,Normal
+P-04,Bronx,Bronx day supervisor,Day,1,School site clearance,Normal
+P-05,Westchester,Westchester on-call,On call,1,,Normal
+P-06,Staten Island,Staten Island on-call,On call,1,Infection control (senior care),High
+P-07,Long Island,Long Island night duty,On call,1,Chemical safety (HazCom),Normal
+P-08,New Jersey,New Jersey day supervisor,Day,1,,High
+P-09,Manhattan,Manhattan on-call,On call,1,,Normal

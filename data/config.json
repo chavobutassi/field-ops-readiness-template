@@ -1,0 +1,13 @@
+{
+  "mode": "demo",
+  "timezone_offset_hours": -3,
+  "weights": {"coverage": 0.30, "credentials": 0.20, "response": 0.15, "condition": 0.20, "backlog": 0.15},
+  "thresholds": {"ready": 75, "watch": 55},
+  "response": {"target_min": 30, "penalty_per_min": 1.2, "window_days": 60},
+  "credential_warn_days": 60,
+  "credential_critical_days": 14,
+  "supplies_audit_max_days": 180,
+  "max_open_orders_per_tech": 4,
+  "rotation_weeks": 4,
+  "coverage_score": {"0": 0, "1": 60, "2": 85, "3": 100}
+}

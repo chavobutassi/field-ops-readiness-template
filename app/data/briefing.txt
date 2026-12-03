@@ -1,0 +1,15 @@
+Readiness 2026-12-02: 79.4 - Ready
+7 critical, 28 warning alert(s).
+Top critical:
+  ! No supervisor based in New Jersey - 4 site(s) have nobody assigned to the area.
+  ! New Jersey is at 47.0 (Act this week) - Weakest factor: coverage.
+  ! Post unfilled: Bronx day supervisor - No eligible supervisor now; first gap week of 2026-11-30 (4 of 4 weeks). Requires: School site clearance.
+  ! Post unfilled: New Jersey day supervisor - No eligible supervisor now; first gap week of 2026-11-30 (4 of 4 weeks).
+  ! Open violation: Ellery High School - A violation is open at this site.
+  ! Overdue: WO-1002 · Deep sanitation · Alder Senior Residence - Urgent priority, 5 day(s) late. Assigned to Elena Marquez.
+Suggested assignments:
+  > WO-1002 (Urgent) -> Nina Okafor
+  > WO-1013 (Urgent) -> Nina Okafor
+  > WO-1012 (Urgent) -> Nina Okafor
+  > WO-1011 (Urgent) -> Amira Haddad
+  > WO-1014 (High) -> Jorge Palacios
