@@ -1,4 +1,4 @@
-Readiness 2026-12-05: 79.4 - Ready (-0.0 vs. last run)
+Readiness 2026-12-06: 79.4 - Ready (-0.0 vs. last run)
 7 critical, 28 warning alert(s).
 Top critical:
   ! No supervisor based in New Jersey - 4 site(s) have nobody assigned to the area.
