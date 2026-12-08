@@ -78,5 +78,21 @@
   },
   "critical": 7,
   "warning": 28
+ },
+ {
+  "date": "2026-12-08",
+  "overall": 79.4,
+  "zones": {
+   "Bronx": 80.9,
+   "Brooklyn": 85.5,
+   "Long Island": 66.6,
+   "Manhattan": 84.8,
+   "New Jersey": 47.0,
+   "Queens": 95.5,
+   "Staten Island": 88.0,
+   "Westchester": 88.0
+  },
+  "critical": 7,
+  "warning": 28
  }
 ]
