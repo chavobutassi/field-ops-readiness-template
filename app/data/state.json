@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T21:29:46+00:00",
- "reference_date": "2026-12-09",
+ "generated_at": "2026-12-10T23:58:42+00:00",
+ "reference_date": "2026-12-10",
  "mode": "demo",
- "demo_shift_days": 64,
+ "demo_shift_days": 65,
  "config": {
   "weights": {
    "coverage": 0.3,
@@ -366,7 +366,7 @@
    "detail": "4 site(s) have nobody assigned to the area.",
    "action": "Assign or hire a supervisor, or formally extend a neighbouring zone.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "IDX-New Jersey",
@@ -377,7 +377,7 @@
    "detail": "Weakest factor: coverage.",
    "action": "Start with coverage.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "POST-P-04",
@@ -388,7 +388,7 @@
    "detail": "No eligible supervisor now; first gap week of 2026-12-07 (4 of 4 weeks). Requires: School site clearance.",
    "action": "Renew the required credential, widen a supervisor's zones, or add a person.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "POST-P-08",
@@ -399,7 +399,7 @@
    "detail": "No eligible supervisor now; first gap week of 2026-12-07 (4 of 4 weeks).",
    "action": "Renew the required credential, widen a supervisor's zones, or add a person.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "SITE-S-0023",
@@ -410,7 +410,7 @@
    "detail": "A violation is open at this site.",
    "action": "Resolve and document it.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "WO-LATE-WO-1002",
@@ -421,7 +421,7 @@
    "detail": "Urgent priority, 5 day(s) late. Assigned to Elena Marquez.",
    "action": "Close it, reschedule it or reassign it today.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "WO-UNASSIGNED-WO-1013",
@@ -429,10 +429,10 @@
    "type": "order",
    "zone": "Bronx",
    "title": "Unassigned: WO-1013 · Roof drain and gutter · Fenwick Market",
-   "detail": "Urgent priority, due 2026-12-18.",
+   "detail": "Urgent priority, due 2026-12-19.",
    "action": "Assign it (see suggested assignments).",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "CRED-T-01-School site clearance",
@@ -440,10 +440,10 @@
    "type": "credential",
    "zone": "Manhattan",
    "title": "Elena Marquez: School site clearance expiring",
-   "detail": "Expires in 50 day(s) (2027-01-28).",
+   "detail": "Expires in 50 day(s) (2027-01-29).",
    "action": "Book the renewal.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "CRED-T-02-Chemical safety (HazCom)",
@@ -451,10 +451,10 @@
    "type": "credential",
    "zone": "Queens",
    "title": "Jorge Palacios: Chemical safety (HazCom) expiring",
-   "detail": "Expires in 27 day(s) (2027-01-05). Needed for: Long Island night duty.",
+   "detail": "Expires in 27 day(s) (2027-01-06). Needed for: Long Island night duty.",
    "action": "Book the renewal.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "CRED-T-02-Infection control (senior care)",
@@ -462,10 +462,10 @@
    "type": "credential",
    "zone": "Queens",
    "title": "Jorge Palacios: Infection control (senior care) expiring",
-   "detail": "Expires in 50 day(s) (2027-01-28).",
+   "detail": "Expires in 50 day(s) (2027-01-29).",
    "action": "Book the renewal.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "CRED-T-04-Chemical safety (HazCom)",
@@ -473,10 +473,10 @@
    "type": "credential",
    "zone": "Manhattan",
    "title": "Victor Salinas: Chemical safety (HazCom) expiring",
-   "detail": "Expires in 27 day(s) (2027-01-05). Needed for: Manhattan day supervisor.",
+   "detail": "Expires in 27 day(s) (2027-01-06). Needed for: Manhattan day supervisor.",
    "action": "Book the renewal.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "CRED-T-04-School site clearance",
@@ -484,10 +484,10 @@
    "type": "credential",
    "zone": "Manhattan",
    "title": "Victor Salinas: School site clearance expiring",
-   "detail": "Expires in 27 day(s) (2027-01-05).",
+   "detail": "Expires in 27 day(s) (2027-01-06).",
    "action": "Book the renewal.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "CRED-T-05-Chemical safety (HazCom)",
@@ -495,10 +495,10 @@
    "type": "credential",
    "zone": "Brooklyn",
    "title": "Amira Haddad: Chemical safety (HazCom) expiring",
-   "detail": "Expires in 27 day(s) (2027-01-05). Needed for: Brooklyn day supervisor.",
+   "detail": "Expires in 27 day(s) (2027-01-06). Needed for: Brooklyn day supervisor.",
    "action": "Book the renewal.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "CRED-T-05-Infection control (senior care)",
@@ -506,10 +506,10 @@
    "type": "credential",
    "zone": "Brooklyn",
    "title": "Amira Haddad: Infection control (senior care) expiring",
-   "detail": "Expires in 27 day(s) (2027-01-05). Needed for: Staten Island on-call.",
+   "detail": "Expires in 27 day(s) (2027-01-06). Needed for: Staten Island on-call.",
    "action": "Book the renewal.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "EVT-Bronx",
@@ -520,7 +520,7 @@
    "detail": "Calls or findings still open.",
    "action": "Close or escalate them.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "EVT-Brooklyn",
@@ -531,7 +531,7 @@
    "detail": "Calls or findings still open.",
    "action": "Close or escalate them.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "EVT-Long Island",
@@ -542,7 +542,7 @@
    "detail": "Calls or findings still open.",
    "action": "Close or escalate them.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "EVT-Manhattan",
@@ -553,7 +553,7 @@
    "detail": "Calls or findings still open.",
    "action": "Close or escalate them.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "EVT-New Jersey",
@@ -564,7 +564,7 @@
    "detail": "Calls or findings still open.",
    "action": "Close or escalate them.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "EVT-Staten Island",
@@ -575,7 +575,7 @@
    "detail": "Calls or findings still open.",
    "action": "Close or escalate them.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "EVT-Westchester",
@@ -586,7 +586,7 @@
    "detail": "Calls or findings still open.",
    "action": "Close or escalate them.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "IDX-Long Island",
@@ -597,7 +597,7 @@
    "detail": "Weakest factor: condition.",
    "action": "Start with condition.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "LOAD-T-01",
@@ -608,7 +608,7 @@
    "detail": "Above the limit of 4.",
    "action": "Move orders to a supervisor with spare capacity.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "OVERBOOK-T-01",
@@ -619,7 +619,7 @@
    "detail": "Manhattan day supervisor; Brooklyn day supervisor.",
    "action": "Add a supervisor or widen another person's zones so posts are not stacked.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "OVERBOOK-T-04",
@@ -630,7 +630,7 @@
    "detail": "Queens night duty; Manhattan on-call.",
    "action": "Add a supervisor or widen another person's zones so posts are not stacked.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "SITE-S-0002",
@@ -638,10 +638,10 @@
    "type": "site",
    "zone": "Long Island",
    "title": "Deep clean due: Calder Distribution Center",
-   "detail": "Last major service 2026-03-19.",
+   "detail": "Last major service 2026-03-20.",
    "action": "Schedule the work.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "SITE-S-0004",
@@ -649,10 +649,10 @@
    "type": "site",
    "zone": "Brooklyn",
    "title": "Supplies low: Fenwick Office Park",
-   "detail": "Last major service 2025-10-07.",
+   "detail": "Last major service 2025-10-08.",
    "action": "Schedule the work.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "SITE-S-0005",
@@ -660,10 +660,10 @@
    "type": "site",
    "zone": "Brooklyn",
    "title": "Deep clean due: Alder Office Park",
-   "detail": "Last major service 2025-09-18.",
+   "detail": "Last major service 2025-09-19.",
    "action": "Schedule the work.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "SITE-S-0011",
@@ -671,10 +671,10 @@
    "type": "site",
    "zone": "Bronx",
    "title": "Supplies low: Calder Distribution Center",
-   "detail": "Last major service 2025-09-16.",
+   "detail": "Last major service 2025-09-17.",
    "action": "Schedule the work.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "SITE-S-0015",
@@ -682,10 +682,10 @@
    "type": "site",
    "zone": "Manhattan",
    "title": "Deep clean due: Hollis Distribution Center",
-   "detail": "Last major service 2026-09-06.",
+   "detail": "Last major service 2026-09-07.",
    "action": "Schedule the work.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "SITE-S-0017",
@@ -693,10 +693,10 @@
    "type": "site",
    "zone": "Long Island",
    "title": "Deep clean due: Alder Plaza",
-   "detail": "Last major service 2025-03-08.",
+   "detail": "Last major service 2025-03-09.",
    "action": "Schedule the work.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "SITE-S-0018",
@@ -704,10 +704,10 @@
    "type": "site",
    "zone": "Brooklyn",
    "title": "Deep clean due: Garrow Gardens",
-   "detail": "Last major service 2025-05-16.",
+   "detail": "Last major service 2025-05-17.",
    "action": "Schedule the work.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "WO-LATE-WO-1003",
@@ -718,7 +718,7 @@
    "detail": "Normal priority, 1 day(s) late. Assigned to Elena Marquez.",
    "action": "Close it, reschedule it or reassign it today.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "WO-LATE-WO-1004",
@@ -729,7 +729,7 @@
    "detail": "Normal priority, 2 day(s) late. Assigned to Victor Salinas.",
    "action": "Close it, reschedule it or reassign it today.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "WO-UNASSIGNED-WO-1005",
@@ -737,10 +737,10 @@
    "type": "order",
    "zone": "Manhattan",
    "title": "Unassigned: WO-1005 · Floor strip and wax · Ellery Court",
-   "detail": "Normal priority, due 2026-12-18.",
+   "detail": "Normal priority, due 2026-12-19.",
    "action": "Assign it (see suggested assignments).",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "AUDIT-Bronx",
@@ -751,7 +751,7 @@
    "detail": "Alder Senior Residence, Calder Office Park, Fenwick Market, Fenwick Senior Residence…",
    "action": "Schedule the audit on the next visit.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "AUDIT-Brooklyn",
@@ -762,7 +762,7 @@
    "detail": "Fenwick Office Park, Hollis Market, Garrow Gardens, Dunmore Elementary…",
    "action": "Schedule the audit on the next visit.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "AUDIT-Long Island",
@@ -773,7 +773,7 @@
    "detail": "Calder Distribution Center",
    "action": "Schedule the audit on the next visit.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "AUDIT-Manhattan",
@@ -784,7 +784,7 @@
    "detail": "Ellery Senior Residence, Ellery Court, Hollis Distribution Center, Ellery High School…",
    "action": "Schedule the audit on the next visit.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "AUDIT-New Jersey",
@@ -795,7 +795,7 @@
    "detail": "Dunmore Office Park, Dunmore Office Park, Ellery Senior Residence",
    "action": "Schedule the audit on the next visit.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "AUDIT-Queens",
@@ -806,7 +806,7 @@
    "detail": "Dunmore High School",
    "action": "Schedule the audit on the next visit.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "AUDIT-Staten Island",
@@ -817,7 +817,7 @@
    "detail": "Brook Market, Calder Court, Dunmore Distribution Center",
    "action": "Schedule the audit on the next visit.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "AUDIT-Westchester",
@@ -828,7 +828,7 @@
    "detail": "Dunmore Municipal Annex, Hollis Court, Dunmore Office Park",
    "action": "Schedule the audit on the next visit.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "SPOF-Bronx",
@@ -839,7 +839,7 @@
    "detail": "6 site(s). Any absence leaves the area uncovered.",
    "action": "Name a backup supervisor.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "SPOF-Long Island",
@@ -850,7 +850,7 @@
    "detail": "2 site(s). Any absence leaves the area uncovered.",
    "action": "Name a backup supervisor.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "SPOF-Staten Island",
@@ -861,7 +861,7 @@
    "detail": "4 site(s). Any absence leaves the area uncovered.",
    "action": "Name a backup supervisor.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   },
   {
    "key": "SPOF-Westchester",
@@ -872,7 +872,7 @@
    "detail": "3 site(s). Any absence leaves the area uncovered.",
    "action": "Name a backup supervisor.",
    "since": "2026-12-02",
-   "days_open": 7
+   "days_open": 8
   }
  ],
  "changes": {
@@ -966,7 +966,7 @@
     "zone": "Bronx",
     "type": "Deep sanitation",
     "priority": "Urgent",
-    "due_date": "2026-12-04",
+    "due_date": "2026-12-05",
     "days_to_due": -5,
     "technician_id": "T-01",
     "technician": "Elena Marquez",
@@ -984,7 +984,7 @@
     "zone": "Bronx",
     "type": "Roof drain and gutter",
     "priority": "Urgent",
-    "due_date": "2026-12-18",
+    "due_date": "2026-12-19",
     "days_to_due": 9,
     "technician_id": null,
     "technician": null,
@@ -1002,7 +1002,7 @@
     "zone": "Bronx",
     "type": "Window cleaning",
     "priority": "Urgent",
-    "due_date": "2026-12-19",
+    "due_date": "2026-12-20",
     "days_to_due": 10,
     "technician_id": "T-01",
     "technician": "Elena Marquez",
@@ -1019,7 +1019,7 @@
     "zone": "Brooklyn",
     "type": "Window cleaning",
     "priority": "Urgent",
-    "due_date": "2026-12-20",
+    "due_date": "2026-12-21",
     "days_to_due": 11,
     "technician_id": "T-03",
     "technician": "Nina Okafor",
@@ -1036,7 +1036,7 @@
     "zone": "Long Island",
     "type": "Roof drain and gutter",
     "priority": "High",
-    "due_date": "2026-12-10",
+    "due_date": "2026-12-11",
     "days_to_due": 1,
     "technician_id": "T-01",
     "technician": "Elena Marquez",
@@ -1054,7 +1054,7 @@
     "zone": "New Jersey",
     "type": "Roof drain and gutter",
     "priority": "High",
-    "due_date": "2026-12-11",
+    "due_date": "2026-12-12",
     "days_to_due": 2,
     "technician_id": "T-04",
     "technician": "Victor Salinas",
@@ -1072,7 +1072,7 @@
     "zone": "Brooklyn",
     "type": "Roof drain and gutter",
     "priority": "High",
-    "due_date": "2026-12-11",
+    "due_date": "2026-12-12",
     "days_to_due": 2,
     "technician_id": "T-05",
     "technician": "Amira Haddad",
@@ -1090,7 +1090,7 @@
     "zone": "Brooklyn",
     "type": "Window cleaning",
     "priority": "High",
-    "due_date": "2026-12-17",
+    "due_date": "2026-12-18",
     "days_to_due": 8,
     "technician_id": "T-02",
     "technician": "Jorge Palacios",
@@ -1107,7 +1107,7 @@
     "zone": "Manhattan",
     "type": "Pre-inspection walkthrough",
     "priority": "Normal",
-    "due_date": "2026-12-07",
+    "due_date": "2026-12-08",
     "days_to_due": -2,
     "technician_id": "T-04",
     "technician": "Victor Salinas",
@@ -1126,7 +1126,7 @@
     "zone": "New Jersey",
     "type": "Roof drain and gutter",
     "priority": "Normal",
-    "due_date": "2026-12-08",
+    "due_date": "2026-12-09",
     "days_to_due": -1,
     "technician_id": "T-01",
     "technician": "Elena Marquez",
@@ -1143,7 +1143,7 @@
     "zone": "Manhattan",
     "type": "Floor strip and wax",
     "priority": "Normal",
-    "due_date": "2026-12-18",
+    "due_date": "2026-12-19",
     "days_to_due": 9,
     "technician_id": null,
     "technician": null,
@@ -1161,7 +1161,7 @@
     "zone": "Staten Island",
     "type": "Deep sanitation",
     "priority": "Normal",
-    "due_date": "2026-12-18",
+    "due_date": "2026-12-19",
     "days_to_due": 9,
     "technician_id": "T-01",
     "technician": "Elena Marquez",
@@ -1178,7 +1178,7 @@
     "zone": "Brooklyn",
     "type": "Roof drain and gutter",
     "priority": "Normal",
-    "due_date": "2026-12-20",
+    "due_date": "2026-12-21",
     "days_to_due": 11,
     "technician_id": "T-03",
     "technician": "Nina Okafor",
@@ -1195,7 +1195,7 @@
     "zone": "Westchester",
     "type": "Roof drain and gutter",
     "priority": "Normal",
-    "due_date": "2026-12-20",
+    "due_date": "2026-12-21",
     "days_to_due": 11,
     "technician_id": "T-03",
     "technician": "Nina Okafor",
@@ -1215,7 +1215,7 @@
     "zone": "Bronx",
     "type": "Deep sanitation",
     "priority": "Urgent",
-    "due_date": "2026-12-04",
+    "due_date": "2026-12-05",
     "current": "T-01",
     "reason": "assigned outside coverage area",
     "suggested": "T-03",
@@ -1230,7 +1230,7 @@
     "zone": "Bronx",
     "type": "Roof drain and gutter",
     "priority": "Urgent",
-    "due_date": "2026-12-18",
+    "due_date": "2026-12-19",
     "current": null,
     "reason": "unassigned",
     "suggested": "T-03",
@@ -1245,7 +1245,7 @@
     "zone": "Bronx",
     "type": "Window cleaning",
     "priority": "Urgent",
-    "due_date": "2026-12-19",
+    "due_date": "2026-12-20",
     "current": "T-01",
     "reason": "assigned outside coverage area",
     "suggested": "T-03",
@@ -1260,7 +1260,7 @@
     "zone": "Brooklyn",
     "type": "Window cleaning",
     "priority": "Urgent",
-    "due_date": "2026-12-20",
+    "due_date": "2026-12-21",
     "current": "T-03",
     "reason": "assigned outside coverage area",
     "suggested": "T-05",
@@ -1277,7 +1277,7 @@
     "zone": "Long Island",
     "type": "Roof drain and gutter",
     "priority": "High",
-    "due_date": "2026-12-10",
+    "due_date": "2026-12-11",
     "current": "T-01",
     "reason": "assigned outside coverage area",
     "suggested": "T-02",
@@ -1292,7 +1292,7 @@
     "zone": "New Jersey",
     "type": "Roof drain and gutter",
     "priority": "High",
-    "due_date": "2026-12-11",
+    "due_date": "2026-12-12",
     "current": "T-04",
     "reason": "assigned outside coverage area",
     "suggested": "T-02",
@@ -1310,7 +1310,7 @@
     "zone": "Brooklyn",
     "type": "Window cleaning",
     "priority": "High",
-    "due_date": "2026-12-17",
+    "due_date": "2026-12-18",
     "current": "T-02",
     "reason": "assigned outside coverage area",
     "suggested": "T-05",
@@ -1327,7 +1327,7 @@
     "zone": "New Jersey",
     "type": "Roof drain and gutter",
     "priority": "Normal",
-    "due_date": "2026-12-08",
+    "due_date": "2026-12-09",
     "current": "T-01",
     "reason": "assigned outside coverage area",
     "suggested": "T-02",
@@ -1345,7 +1345,7 @@
     "zone": "Manhattan",
     "type": "Floor strip and wax",
     "priority": "Normal",
-    "due_date": "2026-12-18",
+    "due_date": "2026-12-19",
     "current": null,
     "reason": "unassigned",
     "suggested": "T-01",
@@ -1362,7 +1362,7 @@
     "zone": "Staten Island",
     "type": "Deep sanitation",
     "priority": "Normal",
-    "due_date": "2026-12-18",
+    "due_date": "2026-12-19",
     "current": "T-01",
     "reason": "assigned outside coverage area",
     "suggested": "T-05",
@@ -1377,7 +1377,7 @@
     "zone": "Brooklyn",
     "type": "Roof drain and gutter",
     "priority": "Normal",
-    "due_date": "2026-12-20",
+    "due_date": "2026-12-21",
     "current": "T-03",
     "reason": "assigned outside coverage area",
     "suggested": "T-05",
@@ -1760,19 +1760,19 @@
     "credentials": [
      {
       "name": "School site clearance",
-      "expires_on": "2027-01-28",
+      "expires_on": "2027-01-29",
       "days_left": 50,
       "status": "expiring"
      },
      {
       "name": "Chemical safety (HazCom)",
-      "expires_on": "2027-10-07",
+      "expires_on": "2027-10-08",
       "days_left": 302,
       "status": "valid"
      },
      {
       "name": "Infection control (senior care)",
-      "expires_on": "2027-10-07",
+      "expires_on": "2027-10-08",
       "days_left": 302,
       "status": "valid"
      }
@@ -1789,19 +1789,19 @@
     "credentials": [
      {
       "name": "Chemical safety (HazCom)",
-      "expires_on": "2027-01-05",
+      "expires_on": "2027-01-06",
       "days_left": 27,
       "status": "expiring"
      },
      {
       "name": "Infection control (senior care)",
-      "expires_on": "2027-01-28",
+      "expires_on": "2027-01-29",
       "days_left": 50,
       "status": "expiring"
      },
      {
       "name": "School site clearance",
-      "expires_on": "2028-01-15",
+      "expires_on": "2028-01-16",
       "days_left": 402,
       "status": "valid"
      }
@@ -1818,19 +1818,19 @@
     "credentials": [
      {
       "name": "Chemical safety (HazCom)",
-      "expires_on": "2027-04-10",
+      "expires_on": "2027-04-11",
       "days_left": 122,
       "status": "valid"
      },
      {
       "name": "Infection control (senior care)",
-      "expires_on": "2027-06-29",
+      "expires_on": "2027-06-30",
       "days_left": 202,
       "status": "valid"
      },
      {
       "name": "OSHA 10-hour",
-      "expires_on": "2027-10-07",
+      "expires_on": "2027-10-08",
       "days_left": 302,
       "status": "valid"
      }
@@ -1847,19 +1847,19 @@
     "credentials": [
      {
       "name": "Chemical safety (HazCom)",
-      "expires_on": "2027-01-05",
+      "expires_on": "2027-01-06",
       "days_left": 27,
       "status": "expiring"
      },
      {
       "name": "School site clearance",
-      "expires_on": "2027-01-05",
+      "expires_on": "2027-01-06",
       "days_left": 27,
       "status": "expiring"
      },
      {
       "name": "Infection control (senior care)",
-      "expires_on": "2028-01-15",
+      "expires_on": "2028-01-16",
       "days_left": 402,
       "status": "valid"
      }
@@ -1876,19 +1876,19 @@
     "credentials": [
      {
       "name": "Infection control (senior care)",
-      "expires_on": "2027-01-05",
+      "expires_on": "2027-01-06",
       "days_left": 27,
       "status": "expiring"
      },
      {
       "name": "Chemical safety (HazCom)",
-      "expires_on": "2027-01-05",
+      "expires_on": "2027-01-06",
       "days_left": 27,
       "status": "expiring"
      },
      {
       "name": "School site clearance",
-      "expires_on": "2027-10-07",
+      "expires_on": "2027-10-08",
       "days_left": 302,
       "status": "valid"
      }
@@ -1935,7 +1935,7 @@
     "type": "Senior care facility",
     "plan": "24/7 coverage",
     "status": "OK",
-    "last_service_date": "2026-08-21",
+    "last_service_date": "2026-08-22",
     "days_since_service": 110,
     "snow_duty": "yes"
    },
@@ -1946,7 +1946,7 @@
     "type": "Warehouse",
     "plan": "24/7 coverage",
     "status": "Supplies low",
-    "last_service_date": "2025-09-16",
+    "last_service_date": "2025-09-17",
     "days_since_service": 449,
     "snow_duty": "yes"
    },
@@ -1957,7 +1957,7 @@
     "type": "Office / municipal",
     "plan": "Daily service",
     "status": "OK",
-    "last_service_date": "2025-08-17",
+    "last_service_date": "2025-08-18",
     "days_since_service": 479,
     "snow_duty": "yes"
    },
@@ -1968,7 +1968,7 @@
     "type": "Supermarket / food retail",
     "plan": "Nightly service",
     "status": "OK",
-    "last_service_date": "2026-03-10",
+    "last_service_date": "2026-03-11",
     "days_since_service": 274,
     "snow_duty": "no"
    },
@@ -1979,7 +1979,7 @@
     "type": "Senior care facility",
     "plan": "24/7 coverage",
     "status": "OK",
-    "last_service_date": "2026-09-17",
+    "last_service_date": "2026-09-18",
     "days_since_service": 83,
     "snow_duty": "yes"
    },
@@ -1990,7 +1990,7 @@
     "type": "Residential building",
     "plan": "24/7 coverage",
     "status": "OK",
-    "last_service_date": "2026-05-22",
+    "last_service_date": "2026-05-23",
     "days_since_service": 201,
     "snow_duty": "no"
    },
@@ -2001,7 +2001,7 @@
     "type": "Office / municipal",
     "plan": "24/7 coverage",
     "status": "Deep clean due",
-    "last_service_date": "2025-09-18",
+    "last_service_date": "2025-09-19",
     "days_since_service": 447,
     "snow_duty": "yes"
    },
@@ -2012,7 +2012,7 @@
     "type": "Warehouse",
     "plan": "24/7 coverage",
     "status": "OK",
-    "last_service_date": "2025-07-25",
+    "last_service_date": "2025-07-26",
     "days_since_service": 502,
     "snow_duty": "yes"
    },
@@ -2023,7 +2023,7 @@
     "type": "School / university",
     "plan": "24/7 coverage",
     "status": "OK",
-    "last_service_date": "2025-11-10",
+    "last_service_date": "2025-11-11",
     "days_since_service": 394,
     "snow_duty": "yes"
    },
@@ -2034,7 +2034,7 @@
     "type": "Office / municipal",
     "plan": "Daily service",
     "status": "Supplies low",
-    "last_service_date": "2025-10-07",
+    "last_service_date": "2025-10-08",
     "days_since_service": 428,
     "snow_duty": "no"
    },
@@ -2045,7 +2045,7 @@
     "type": "Residential building",
     "plan": "24/7 coverage",
     "status": "Deep clean due",
-    "last_service_date": "2025-05-16",
+    "last_service_date": "2025-05-17",
     "days_since_service": 572,
     "snow_duty": "yes"
    },
@@ -2056,7 +2056,7 @@
     "type": "Supermarket / food retail",
     "plan": "Nightly service",
     "status": "OK",
-    "last_service_date": "2026-09-12",
+    "last_service_date": "2026-09-13",
     "days_since_service": 88,
     "snow_duty": "no"
    },
@@ -2067,7 +2067,7 @@
     "type": "Residential building",
     "plan": "24/7 coverage",
     "status": "Deep clean due",
-    "last_service_date": "2025-03-08",
+    "last_service_date": "2025-03-09",
     "days_since_service": 641,
     "snow_duty": "yes"
    },
@@ -2078,7 +2078,7 @@
     "type": "Warehouse",
     "plan": "Daily service",
     "status": "Deep clean due",
-    "last_service_date": "2026-03-19",
+    "last_service_date": "2026-03-20",
     "days_since_service": 265,
     "snow_duty": "yes"
    },
@@ -2089,7 +2089,7 @@
     "type": "School / university",
     "plan": "24/7 coverage",
     "status": "OK",
-    "last_service_date": "2026-10-23",
+    "last_service_date": "2026-10-24",
     "days_since_service": 47,
     "snow_duty": "yes"
    },
@@ -2100,7 +2100,7 @@
     "type": "Residential building",
     "plan": "24/7 coverage",
     "status": "OK",
-    "last_service_date": "2026-01-25",
+    "last_service_date": "2026-01-26",
     "days_since_service": 318,
     "snow_duty": "yes"
    },
@@ -2111,7 +2111,7 @@
     "type": "School / university",
     "plan": "Daily service",
     "status": "Open violation",
-    "last_service_date": "2025-10-03",
+    "last_service_date": "2025-10-04",
     "days_since_service": 432,
     "snow_duty": "yes"
    },
@@ -2122,7 +2122,7 @@
     "type": "Senior care facility",
     "plan": "24/7 coverage",
     "status": "OK",
-    "last_service_date": "2025-04-10",
+    "last_service_date": "2025-04-11",
     "days_since_service": 608,
     "snow_duty": "yes"
    },
@@ -2133,7 +2133,7 @@
     "type": "Office / municipal",
     "plan": "Nightly service",
     "status": "OK",
-    "last_service_date": "2025-08-28",
+    "last_service_date": "2025-08-29",
     "days_since_service": 468,
     "snow_duty": "yes"
    },
@@ -2144,7 +2144,7 @@
     "type": "Warehouse",
     "plan": "Daily service",
     "status": "Deep clean due",
-    "last_service_date": "2026-09-06",
+    "last_service_date": "2026-09-07",
     "days_since_service": 94,
     "snow_duty": "yes"
    },
@@ -2155,7 +2155,7 @@
     "type": "Office / municipal",
     "plan": "Daily service",
     "status": "OK",
-    "last_service_date": "2026-06-29",
+    "last_service_date": "2026-06-30",
     "days_since_service": 163,
     "snow_duty": "yes"
    },
@@ -2166,7 +2166,7 @@
     "type": "Office / municipal",
     "plan": "24/7 coverage",
     "status": "OK",
-    "last_service_date": "2026-07-25",
+    "last_service_date": "2026-07-26",
     "days_since_service": 137,
     "snow_duty": "no"
    },
@@ -2177,7 +2177,7 @@
     "type": "Residential building",
     "plan": "Weekly + on call",
     "status": "OK",
-    "last_service_date": "2025-12-28",
+    "last_service_date": "2025-12-29",
     "days_since_service": 346,
     "snow_duty": "yes"
    },
@@ -2188,7 +2188,7 @@
     "type": "Senior care facility",
     "plan": "Weekly + on call",
     "status": "OK",
-    "last_service_date": "2026-04-22",
+    "last_service_date": "2026-04-23",
     "days_since_service": 231,
     "snow_duty": "yes"
    },
@@ -2199,7 +2199,7 @@
     "type": "School / university",
     "plan": "Nightly service",
     "status": "OK",
-    "last_service_date": "2026-05-04",
+    "last_service_date": "2026-05-05",
     "days_since_service": 219,
     "snow_duty": "yes"
    },
@@ -2210,7 +2210,7 @@
     "type": "Supermarket / food retail",
     "plan": "Daily service",
     "status": "OK",
-    "last_service_date": "2025-11-26",
+    "last_service_date": "2025-11-27",
     "days_since_service": 378,
     "snow_duty": "no"
    },
@@ -2221,7 +2221,7 @@
     "type": "Residential building",
     "plan": "Daily service",
     "status": "OK",
-    "last_service_date": "2025-01-20",
+    "last_service_date": "2025-01-21",
     "days_since_service": 688,
     "snow_duty": "no"
    },
@@ -2232,7 +2232,7 @@
     "type": "Warehouse",
     "plan": "24/7 coverage",
     "status": "OK",
-    "last_service_date": "2026-10-07",
+    "last_service_date": "2026-10-08",
     "days_since_service": 63,
     "snow_duty": "no"
    },
@@ -2243,7 +2243,7 @@
     "type": "Supermarket / food retail",
     "plan": "Daily service",
     "status": "OK",
-    "last_service_date": "2026-08-10",
+    "last_service_date": "2026-08-11",
     "days_since_service": 121,
     "snow_duty": "yes"
    },
@@ -2254,7 +2254,7 @@
     "type": "Office / municipal",
     "plan": "24/7 coverage",
     "status": "OK",
-    "last_service_date": "2025-08-10",
+    "last_service_date": "2025-08-11",
     "days_since_service": 486,
     "snow_duty": "no"
    },
@@ -2265,7 +2265,7 @@
     "type": "Office / municipal",
     "plan": "Nightly service",
     "status": "OK",
-    "last_service_date": "2026-01-08",
+    "last_service_date": "2026-01-09",
     "days_since_service": 335,
     "snow_duty": "no"
    },
@@ -2276,7 +2276,7 @@
     "type": "Residential building",
     "plan": "24/7 coverage",
     "status": "OK",
-    "last_service_date": "2026-06-17",
+    "last_service_date": "2026-06-18",
     "days_since_service": 175,
     "snow_duty": "yes"
    }
@@ -2394,11 +2394,27 @@
    },
    "critical": 7,
    "warning": 28
+  },
+  {
+   "date": "2026-12-10",
+   "overall": 79.4,
+   "zones": {
+    "Bronx": 80.9,
+    "Brooklyn": 85.5,
+    "Long Island": 66.6,
+    "Manhattan": 84.8,
+    "New Jersey": 47.0,
+    "Queens": 95.5,
+    "Staten Island": 88.0,
+    "Westchester": 88.0
+   },
+   "critical": 7,
+   "warning": 28
   }
  ],
  "briefing": {
   "subject": "[Readiness] 79.4 Ready - 7 critical",
-  "text": "Readiness 2026-12-09: 79.4 - Ready (-0.0 vs. last run)\n7 critical, 28 warning alert(s).\nTop critical:\n  ! No supervisor based in New Jersey - 4 site(s) have nobody assigned to the area.\n  ! New Jersey is at 47.0 (Act this week) - Weakest factor: coverage.\n  ! Post unfilled: Bronx day supervisor - No eligible supervisor now; first gap week of 2026-12-07 (4 of 4 weeks). Requires: School site clearance.\n  ! Post unfilled: New Jersey day supervisor - No eligible supervisor now; first gap week of 2026-12-07 (4 of 4 weeks).\n  ! Open violation: Ellery High School - A violation is open at this site.\n  ! Overdue: WO-1002 · Deep sanitation · Alder Senior Residence - Urgent priority, 5 day(s) late. Assigned to Elena Marquez.\nSuggested assignments:\n  > WO-1002 (Urgent) -> Nina Okafor\n  > WO-1013 (Urgent) -> Nina Okafor\n  > WO-1012 (Urgent) -> Nina Okafor\n  > WO-1011 (Urgent) -> Amira Haddad\n  > WO-1014 (High) -> Jorge Palacios",
+  "text": "Readiness 2026-12-10: 79.4 - Ready (-0.0 vs. last run)\n7 critical, 28 warning alert(s).\nTop critical:\n  ! No supervisor based in New Jersey - 4 site(s) have nobody assigned to the area.\n  ! New Jersey is at 47.0 (Act this week) - Weakest factor: coverage.\n  ! Post unfilled: Bronx day supervisor - No eligible supervisor now; first gap week of 2026-12-07 (4 of 4 weeks). Requires: School site clearance.\n  ! Post unfilled: New Jersey day supervisor - No eligible supervisor now; first gap week of 2026-12-07 (4 of 4 weeks).\n  ! Open violation: Ellery High School - A violation is open at this site.\n  ! Overdue: WO-1002 · Deep sanitation · Alder Senior Residence - Urgent priority, 5 day(s) late. Assigned to Elena Marquez.\nSuggested assignments:\n  > WO-1002 (Urgent) -> Nina Okafor\n  > WO-1013 (Urgent) -> Nina Okafor\n  > WO-1012 (Urgent) -> Nina Okafor\n  > WO-1011 (Urgent) -> Amira Haddad\n  > WO-1014 (High) -> Jorge Palacios",
   "new_critical": [],
   "has_new_critical": false
  }
