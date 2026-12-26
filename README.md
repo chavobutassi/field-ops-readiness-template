@@ -16,6 +16,7 @@ You do not need special software. Five flat tables, exported from a spreadsheet 
 | `docs/readiness_index.md` | How the weekly readiness score is calculated |
 | `docs/weekly_routine.md` | A 30-minute weekly routine that a new supervisor can follow |
 | `docs/pilot_protocol_90_days.md` | A 90-day pilot with a baseline, weekly measures and targets |
+| `reference/supabase/` | Optional: a multi-organization database schema with roles and security rules, plus an isolation test |
 
 ## The five tables
 
